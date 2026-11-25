@@ -1,0 +1,13 @@
+@forward 'reset';
+
+:root {
+  //colors
+  --bg-primary: #ffffff;
+
+  //border-radius
+  --border-radius-round: 1000px;
+  --border-radius: 10px;
+
+  //transition
+  --ease-cubic: cubic-bezier(0.33, 1, 0.68, 1);
+}
