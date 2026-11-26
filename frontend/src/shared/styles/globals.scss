@@ -3,11 +3,30 @@
 :root {
   //colors
   --bg-primary: #ffffff;
+  --bg-secondary: #f1f4fb;
+  --bg-blue: #202944;
+
+  --text-primary: #f0f0f0;
+
+  --accent-blue: #4a59c6;
+  --accent-blue-hovered: #3e4db2;
+  --accent-blue-pressed: #35429d;
 
   //border-radius
   --border-radius-round: 1000px;
-  --border-radius: 10px;
+  --border-radius-m: 10px;
+  --border-radius-s: 7px;
 
   //transition
   --ease-cubic: cubic-bezier(0.33, 1, 0.68, 1);
+
+  //fonts
+  --font-heading-m: 30px;
+  --font-heading-s: 24px;
+  --font-text-m: 18px;
+  --font-text-s: 14px;
+}
+
+body {
+  background-color: var(--bg-secondary);
 }

@@ -1,0 +1,17 @@
+.button {
+  color: var(--text-primary);
+  background-color: var(--accent-blue);
+  border-radius: var(--border-radius-s);
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: 0.2s var(--ease-cubic);
+  font-size: var(--font-text-s);
+
+  &:hover {
+    background-color: var(--accent-blue-hovered);
+  }
+
+  &:active {
+    background-color: var(--accent-blue-pressed);
+  }
+}

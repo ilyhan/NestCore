@@ -1,0 +1,14 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  width: 100%;
+
+  .header {
+    width: 100%;
+    padding: 15px 15px;
+    background-color: var(--bg-primary);
+    border-radius: var(--border-radius-m);
+  }
+}
