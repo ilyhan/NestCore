@@ -1,0 +1,13 @@
+.filters {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 20px 15px;
+  background-color: var(--bg-primary);
+  border-radius: var(--border-radius-m);
+
+  &__search {
+    min-width: 250px;
+  }
+}

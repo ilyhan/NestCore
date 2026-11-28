@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import clsx from 'clsx';
 import css from './styles.module.scss';
@@ -8,17 +8,31 @@ type ButtonProps = {
   link?: string;
   onClick?: () => void;
   className?: string;
+  type?: 'blue' | 'gray';
+  style?: CSSProperties;
 };
 
-export const Button = ({ children, link, onClick, className }: ButtonProps) => {
-  const classes = clsx(css.button, className);
+export const Button = ({
+  children,
+  link,
+  onClick,
+  className,
+  type = 'blue',
+  style,
+}: ButtonProps) => {
+  const typeClasses = {
+    blue: css.blue,
+    gray: css.gray,
+  };
+
+  const classes = clsx(css.button, typeClasses[type], className);
 
   return link ? (
-    <Link to={link} className={classes}>
+    <Link to={link} className={classes} style={style}>
       {children}
     </Link>
   ) : (
-    <button className={classes} onClick={onClick}>
+    <button className={classes} onClick={onClick} style={style}>
       {children}
     </button>
   );

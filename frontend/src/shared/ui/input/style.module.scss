@@ -1,0 +1,21 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid var(--border-gray);
+  border-radius: var(--border-radius-m);
+  background-color: var(--bg-primary);
+  padding: 10px 10px;
+  font-size: var(--font-text-s);
+  transition: 0.2s var(--ease-cubic);
+
+  &:focus-within {
+    border: 1px solid var(--border-gray-focus);
+  }
+
+  .input {
+    border: none;
+    outline: none;
+    width: 100%;
+  }
+}

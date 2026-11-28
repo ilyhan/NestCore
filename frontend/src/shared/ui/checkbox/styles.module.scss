@@ -1,0 +1,51 @@
+.checkbox {
+  display: none;
+  visibility: hidden;
+
+  &__icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+    border-radius: var(--border-radius-s);
+    border: 1px solid var(--border-gray);
+    transition: 0.2s var(--ease-cubic);
+  }
+
+  &__icon svg {
+    fill: none;
+    stroke: var(--bg-primary);
+    stroke-width: 3;
+    stroke-dasharray: 17;
+    stroke-dashoffset: 17;
+    transform: translate3d(0, 0, 0);
+    stroke-linecap: butt;
+    stroke-linejoin: butt;
+  }
+
+  &__label_text {
+    float: left;
+    margin-left: 14px;
+  }
+
+  &__wrapper {
+    user-select: none;
+  }
+
+  &__wrapper label {
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: 20px auto;
+  }
+
+  &:checked + &__icon {
+    background-color: var(--accent-blue);
+    border: none;
+  }
+
+  &:checked + &__icon svg {
+    stroke-dashoffset: 0;
+    transition: 0.2s var(--ease-cubic);
+  }
+}
