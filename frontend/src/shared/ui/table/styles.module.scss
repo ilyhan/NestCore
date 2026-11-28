@@ -1,0 +1,36 @@
+.wrapper {
+  overflow: auto;
+  border-radius: var(--border-radius-s);
+
+  .table {
+    width: 100%;
+    border-spacing: 0;
+    border-radius: var(--border-radius-s);
+    overflow: hidden;
+
+    .thead {
+      background-color: var(--bg-secondary);
+
+      th {
+        padding: 10px;
+        text-align: start;
+      }
+    }
+
+    .tbody {
+      tr {
+        transition: 0.2s var(--ease-cubic);
+        cursor: pointer;
+
+        &:hover {
+          background-color: var(--bg-secondary-hovered);
+        }
+      }
+
+      td {
+        padding: 10px;
+        border-bottom: 2px solid var(--bg-secondary);
+      }
+    }
+  }
+}

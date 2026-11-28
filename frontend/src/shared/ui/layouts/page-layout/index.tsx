@@ -18,7 +18,7 @@ export const PageLayout = ({ children, header }: PageLayoutProps) => {
         </div>
       )}
 
-      <div>{children}</div>
+      <div className={css.content}>{children}</div>
     </div>
   );
 };

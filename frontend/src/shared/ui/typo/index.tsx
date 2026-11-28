@@ -1,5 +1,5 @@
 import css from './styles.module.scss';
-import React, { type ReactNode } from 'react';
+import React, { type CSSProperties, type ReactNode } from 'react';
 import clsx from 'clsx';
 
 type TypoTag = 'h1' | 'h2' | 'h3' | 'p' | 'span';
@@ -17,14 +17,15 @@ type TypoProps = {
   as?: TypoTag;
   design?: TextType;
   className?: string;
+  style?: CSSProperties;
 };
 
-export const Typo = ({ children, as, design, className }: TypoProps) => {
+export const Typo = ({ children, as, design, className, style }: TypoProps) => {
   const tag = as ?? 'span';
 
   return React.createElement(
     tag,
-    { className: clsx(className, CLASS_LIST[design ?? 'Text_M']) },
+    { className: clsx(className, CLASS_LIST[design ?? 'Text_M']), style },
     children,
   );
 };

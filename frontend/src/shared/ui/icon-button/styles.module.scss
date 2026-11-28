@@ -1,0 +1,8 @@
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px;
+  width: calc(var(--size) * 1px);
+  height: calc(var(--size) * 1px);
+}
