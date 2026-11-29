@@ -8,7 +8,7 @@ type ButtonProps = {
   link?: string;
   onClick?: () => void;
   className?: string;
-  type?: 'blue' | 'gray';
+  type?: 'blue' | 'gray' | 'transparent';
   style?: CSSProperties;
 };
 
@@ -23,6 +23,7 @@ export const Button = ({
   const typeClasses = {
     blue: css.blue,
     gray: css.gray,
+    transparent: css.transparent,
   };
 
   const classes = clsx(css.button, typeClasses[type], className);

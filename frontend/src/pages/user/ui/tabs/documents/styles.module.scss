@@ -1,0 +1,18 @@
+.wrapper {
+  grid-column: span 2;
+
+  .chapter {
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: var(--bg-secondary);
+    border-radius: var(--border-radius-m);
+  }
+
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+}

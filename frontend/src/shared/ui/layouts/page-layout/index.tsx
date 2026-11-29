@@ -1,13 +1,19 @@
 import { type ReactNode } from 'react';
 import css from './styles.module.scss';
 import { Typo } from '../../typo';
+import clsx from 'clsx';
 
 type PageLayoutProps = {
   children: ReactNode;
   header?: string;
+  className?: string;
 };
 
-export const PageLayout = ({ children, header }: PageLayoutProps) => {
+export const PageLayout = ({
+  children,
+  header,
+  className,
+}: PageLayoutProps) => {
   return (
     <div className={css.layout}>
       {header && (
@@ -18,7 +24,7 @@ export const PageLayout = ({ children, header }: PageLayoutProps) => {
         </div>
       )}
 
-      <div className={css.content}>{children}</div>
+      <div className={clsx(css.content, className)}>{children}</div>
     </div>
   );
 };

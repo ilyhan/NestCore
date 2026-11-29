@@ -11,6 +11,8 @@ export const CitizensPage = () => {
 
   const generateRowId = (row: CitizensMain) => String(row.id);
 
+  const data = citizens.map((c) => c.general);
+
   const handleClick = (row: CitizensMain) => {
     navigate(`${row.id}`);
   };
@@ -22,7 +24,7 @@ export const CitizensPage = () => {
         <div className={css.table}>
           <Table<CitizensMain>
             columns={columns}
-            data={citizens}
+            data={data}
             getRowId={generateRowId}
             onRowClick={handleClick}
           />
