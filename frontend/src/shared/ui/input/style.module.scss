@@ -3,6 +3,11 @@
   display: block;
 }
 
+.validate {
+  position: relative;
+  padding-bottom: 17px;
+}
+
 .wrapper {
   display: flex;
   align-items: center;
@@ -13,6 +18,10 @@
   padding: 10px 10px;
   font-size: var(--font-text-s);
   transition: 0.2s var(--ease-cubic);
+
+  &_error {
+    border: 1px solid var(--accent-red);
+  }
 
   &:focus-within {
     border: 1px solid var(--border-gray-focus);
@@ -34,5 +43,11 @@
     &:disabled {
       background-color: transparent;
     }
+  }
+
+  .error {
+    position: absolute;
+    bottom: 0px;
+    color: var(--accent-red);
   }
 }

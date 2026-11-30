@@ -1,22 +1,43 @@
 import type { Citizens } from '@/shared/types';
-import { useState, type SubmitEvent } from 'react';
+import { useState } from 'react';
 import { TabForm } from '../tab-form';
 import { Input } from '@/shared/ui';
+import { useForm } from 'react-hook-form';
+import { contactSchema, type ContactsFormValues } from './lib';
+import { zodResolver } from '@hookform/resolvers/zod';
+
+const fields = [
+  { name: 'phoneNumber', label: 'Номер телефона', type: 'tel' },
+  { name: 'email', label: 'Почта', type: 'email' },
+  { name: 'telegram', label: 'Телеграм', type: 'text' },
+  { name: 'cite', label: 'Сайт', type: 'url' },
+] as const;
 
 export const Contacts = ({ contacts }: Citizens) => {
-  const { phoneNumber, email, telegram, cite } = contacts;
   const [isEdit, setIsEdit] = useState(false);
 
-  const handleSubmit = (e: SubmitEvent<HTMLFormElement>) => {
-    e.preventDefault();
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors },
+  } = useForm<ContactsFormValues>({
+    values: contacts,
+    resolver: zodResolver(contactSchema),
+  });
+
+  const handleSubmitForm = () => {
+    console.log('New');
+    setIsEdit(false);
   };
 
   const handleReset = () => {
+    reset(contacts);
     setIsEdit(false);
   };
 
   const handleEdit = () => {
-    setIsEdit((prev) => !prev);
+    setIsEdit(true);
   };
 
   return (
@@ -24,17 +45,21 @@ export const Contacts = ({ contacts }: Citizens) => {
       isEdit={isEdit}
       onChangeEdit={handleEdit}
       onCancel={handleReset}
-      onSubmit={handleSubmit}
+      onSubmit={handleSubmit(handleSubmitForm)}
     >
-      <Input
-        value={phoneNumber}
-        label="Номер телефона"
-        required
-        disabled={!isEdit}
-      />
-      <Input value={email} label="Почта" disabled={!isEdit} />
-      <Input value={telegram} label="Телеграм" disabled={!isEdit} />
-      <Input value={cite} label="Сайт" disabled={!isEdit} />
+      {fields.map(({ name, label, type }) => (
+        <Input
+          {...register(name)}
+          key={name}
+          id={name}
+          type={type}
+          label={label}
+          required={name === 'phoneNumber'}
+          disabled={!isEdit}
+          error={errors[name]?.message}
+          validate
+        />
+      ))}
     </TabForm>
   );
 };

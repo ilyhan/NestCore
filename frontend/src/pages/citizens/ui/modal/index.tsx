@@ -199,7 +199,7 @@ export const ModalFilters = ({
 
           <div className={css.modal__actions}>
             <Button
-              type="gray"
+              mode="gray"
               onClick={() =>
                 setCurFilters({ city: [], sex: [], age: [] })
               }

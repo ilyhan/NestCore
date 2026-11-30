@@ -6,9 +6,17 @@ import { Typo } from '../typo';
 type InputProps = ComponentPropsWithoutRef<'input'> & {
   label?: string;
   icon?: ReactNode;
+  error?: string;
+  validate?: boolean;
 };
 
-export const Input = ({ icon, label, ...props }: InputProps) => {
+export const Input = ({
+  icon,
+  label,
+  error,
+  validate = false,
+  ...props
+}: InputProps) => {
   return (
     <div>
       {label && (
@@ -18,12 +26,22 @@ export const Input = ({ icon, label, ...props }: InputProps) => {
           </Typo>
         </label>
       )}
-      <div className={css.wrapper}>
-        {icon && icon}
-        <input
-          {...props}
-          className={clsx(css.input, props.className)}
-        />
+
+      <div className={clsx(validate && css.validate)}>
+        <div
+          className={clsx(css.wrapper, error && css.wrapper_error)}
+        >
+          {icon && icon}
+          <input
+            {...props}
+            className={clsx(css.input, props.className)}
+          />
+          {error && (
+            <Typo design="Text_XS" className={css.error}>
+              {error}
+            </Typo>
+          )}
+        </div>
       </div>
     </div>
   );

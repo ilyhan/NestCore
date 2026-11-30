@@ -33,7 +33,7 @@ export const Tabs = ({ ...user }: Citizens) => {
           {tabsData.map(({ label }) => (
             <li key={label}>
               <Button
-                type={label == selectedTab ? 'gray' : 'transparent'}
+                mode={label == selectedTab ? 'gray' : 'transparent'}
                 className={css.tabs__btn}
                 onClick={() => setSelectedTab(label)}
               >

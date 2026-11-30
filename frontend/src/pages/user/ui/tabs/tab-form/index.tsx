@@ -22,18 +22,31 @@ export const TabForm = ({
       <div className={css.form__content}>{children}</div>
 
       <div className={css.form__actions}>
-        {isEdit && (
+        {isEdit ? (
+          <>
+            <Button
+              key="cancel"
+              className={css.form__button}
+              mode="gray"
+              onClick={onCancel}
+              type="button"
+            >
+              Отменить
+            </Button>
+
+            <Button className={css.form__button} type="submit">
+              Сохранить
+            </Button>
+          </>
+        ) : (
           <Button
             className={css.form__button}
-            type="gray"
-            onClick={onCancel}
+            onClick={onChangeEdit}
+            type="button"
           >
-            Отменить
+            Редактировать
           </Button>
         )}
-        <Button className={css.form__button} onClick={onChangeEdit}>
-          {isEdit ? 'Сохранить' : 'Редактировать'}
-        </Button>
       </div>
     </form>
   );

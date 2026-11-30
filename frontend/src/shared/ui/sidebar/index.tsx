@@ -20,7 +20,7 @@ export const Sidebar = () => {
             <li key={title}>
               <Button
                 link={link}
-                type={link == currentRoute ? 'blue' : 'transparent'}
+                mode={link == currentRoute ? 'blue' : 'transparent'}
                 className={css.button}
               >
                 {title}

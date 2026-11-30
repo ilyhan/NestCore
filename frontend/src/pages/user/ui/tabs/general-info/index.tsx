@@ -1,24 +1,50 @@
+import { useState } from 'react';
 import type { Citizens } from '@/shared/types';
 import { Input, Select } from '@/shared/ui';
-import { useState, type SubmitEvent } from 'react';
 import { TabForm } from '../tab-form';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { generalInfoSchema, type GeneralInfoFormValues } from './lib';
+import { useForm } from 'react-hook-form';
+
+const nameFields = [
+  { name: 'firstName', label: 'Имя', required: true },
+  { name: 'lastName', label: 'Фамилия', required: true },
+  { name: 'middleName', label: 'Отчество', required: false },
+] as const;
+
+const sexOptions = [
+  { value: 'men', title: 'Мужской' },
+  { value: 'women', title: 'Женский' },
+];
 
 export const GeneralInfo = ({ general }: Citizens) => {
   const [isEdit, setIsEdit] = useState(false);
 
-  const { firstName, lastName, middleName, sex, city, dateBirtday } =
-    general;
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors },
+  } = useForm<GeneralInfoFormValues>({
+    resolver: zodResolver(generalInfoSchema),
+    defaultValues: {
+      ...general,
+      dateBirtday: general.dateBirtday.toISOString().slice(0, 10),
+    },
+  });
 
-  const handleSubmit = (e: SubmitEvent<HTMLFormElement>) => {
-    e.preventDefault();
+  const handleSubmitForm = () => {
+    console.log('general');
+    setIsEdit(false);
   };
 
   const handleReset = () => {
+    reset();
     setIsEdit(false);
   };
 
   const handleEdit = () => {
-    setIsEdit((prev) => !prev);
+    setIsEdit(true);
   };
 
   return (
@@ -26,32 +52,50 @@ export const GeneralInfo = ({ general }: Citizens) => {
       isEdit={isEdit}
       onChangeEdit={handleEdit}
       onCancel={handleReset}
-      onSubmit={handleSubmit}
+      onSubmit={handleSubmit(handleSubmitForm)}
     >
-      <Input
-        value={firstName}
-        label="Имя"
-        required
-        disabled={!isEdit}
-      />
-      <Input value={lastName} label="Фамилия" disabled={!isEdit} />
-      <Input value={middleName} label="Отчетво" disabled={!isEdit} />
+      {nameFields.map(({ name, label, required }) => (
+        <Input
+          {...register(name)}
+          key={name}
+          id={name}
+          label={label}
+          disabled={!isEdit}
+          error={errors[name]?.message}
+          required={required}
+          validate
+        />
+      ))}
+
       <Select
-        value={sex}
+        {...register('sex')}
+        id="sex"
         label="Пол"
-        options={[
-          { value: 'test', title: 'test' },
-          { value: 'test2', title: 'test2' },
-        ]}
-        withEmptyPlacholder={true}
+        options={sexOptions}
         disabled={!isEdit}
+        withEmptyPlacholder
+        required
       />
-      <Input value={city} label="Город" disabled={!isEdit} />
+
       <Input
+        {...register('city')}
+        id="city"
+        label="Город"
+        disabled={!isEdit}
+        error={errors.city?.message}
+        required
+        validate
+      />
+
+      <Input
+        {...register('dateBirtday')}
+        id="dateBirtday"
         type="date"
-        defaultValue={dateBirtday.toISOString().slice(0, 10)}
         label="Дата рождения"
         disabled={!isEdit}
+        error={errors.dateBirtday?.message}
+        required
+        validate
       />
     </TabForm>
   );
