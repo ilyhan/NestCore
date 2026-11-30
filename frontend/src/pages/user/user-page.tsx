@@ -1,8 +1,7 @@
 import { PageLayout } from '@/shared/ui';
 import { useParams } from 'react-router-dom';
 import { citizens } from '@/shared/mock/citizens';
-import { Header } from './ui/header';
-import { Tabs } from './ui/tabs';
+import { Header, Tabs } from './ui';
 import css from './styles.module.scss';
 
 export const UserPage = () => {
