@@ -18,7 +18,7 @@ export const IconButton = ({
 }: IconButtonProps) => {
   return (
     <Button
-      type="gray"
+      mode="gray"
       className={clsx(css.button, className)}
       style={{ '--size': size } as CSSProperties}
       onClick={onClick}
