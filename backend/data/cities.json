@@ -1,0 +1,14 @@
+[
+  {"id":"moscow","name":"Москва"},
+  {"id":"saint-petersburg","name":"Санкт-Петербург"},
+  {"id":"voronezh","name":"Воронеж"},
+  {"id":"kazan","name":"Казань"},
+  {"id":"krasnodar","name":"Краснодар"},
+  {"id":"yekaterinburg","name":"Екатеринбург"},
+  {"id":"novosibirsk","name":"Новосибирск"},
+  {"id":"rostov-on-don","name":"Ростов-на-Дону"},
+  {"id":"nizhny-novgorod","name":"Нижний Новгород"},
+  {"id":"samara","name":"Самара"},
+  {"id":"ufa","name":"Уфа"},
+  {"id":"perm","name":"Пермь"}
+]
