@@ -5,6 +5,7 @@ import { Input } from '@/shared/ui';
 import { useForm } from 'react-hook-form';
 import { contactSchema, type ContactsFormValues } from './lib';
 import { zodResolver } from '@hookform/resolvers/zod';
+import { useUpdateCitizen } from '@/shared/api';
 
 const fields = [
   { name: 'phoneNumber', label: 'Номер телефона', type: 'tel' },
@@ -13,8 +14,13 @@ const fields = [
   { name: 'cite', label: 'Сайт', type: 'url' },
 ] as const;
 
-export const Contacts = ({ contacts }: Citizens) => {
+type ContactsProps = Citizens & {
+  id: string;
+};
+
+export const Contacts = ({ id, contacts }: ContactsProps) => {
   const [isEdit, setIsEdit] = useState(false);
+  const { mutate, isPending } = useUpdateCitizen(id);
 
   const {
     register,
@@ -26,9 +32,16 @@ export const Contacts = ({ contacts }: Citizens) => {
     resolver: zodResolver(contactSchema),
   });
 
-  const handleSubmitForm = () => {
-    console.log('New');
-    setIsEdit(false);
+  const handleSubmitForm = (values: ContactsFormValues) => {
+    mutate(
+      { contacts: values },
+      {
+        onSuccess: ({ contacts: savedContacts }) => {
+          reset(savedContacts);
+          setIsEdit(false);
+        },
+      },
+    );
   };
 
   const handleReset = () => {
@@ -43,6 +56,7 @@ export const Contacts = ({ contacts }: Citizens) => {
   return (
     <TabForm
       isEdit={isEdit}
+      isLoading={isPending}
       onChangeEdit={handleEdit}
       onCancel={handleReset}
       onSubmit={handleSubmit(handleSubmitForm)}

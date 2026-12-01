@@ -1,5 +1,7 @@
 import { useState } from 'react';
 import clsx from 'clsx';
+import { useGetAges, useGetCities } from '@/shared/api';
+import { ArrowIcon, CloseIcon } from '@/shared/assets/icons';
 import type { FilterOption, FiltersType } from '@/shared/types';
 import {
   Button,
@@ -8,79 +10,20 @@ import {
   Modal,
   Typo,
 } from '@/shared/ui';
-import { ArrowIcon, CloseIcon } from '@/shared/assets/icons';
 import css from './styles.module.scss';
+import { sexOptions } from '@/shared/lib/constans';
 
-const cityMock: FilterOption[] = [
-  {
-    value: 'Москва',
-    label: 'Москва',
-  },
-  {
-    value: 'Воронеж',
-    label: 'Воронеж',
-  },
-];
-
-const ageMock: FilterOption<number[]>[] = [
-  {
-    value: [0, 18],
-    label: '0 - 18',
-  },
-  {
-    value: [19, 30],
-    label: '19 - 30',
-  },
-  {
-    value: [31, 45],
-    label: '31 - 45',
-  },
-  {
-    value: [46, 60],
-    label: '46 - 60',
-  },
-  {
-    value: [65, 150],
-    label: '65+',
-  },
-];
-
-type FiltersList = {
-  label: string;
-  chapter: keyof FiltersType;
-};
-
-const filtersMock: FiltersList[] = [
-  {
-    label: 'Город',
-    chapter: 'city',
-  },
-  {
-    label: 'Пол',
-    chapter: 'sex',
-  },
-  {
-    label: 'Возраст',
-    chapter: 'age',
-  },
-];
-
-const sexMock: FilterOption[] = [
-  { value: 'men', label: 'Мужской' },
-  { value: 'women', label: 'Женский' },
-];
-
-const optionsByChapter: FiltersType = {
-  city: cityMock,
-  sex: sexMock,
-  age: ageMock,
-};
+const filterSections = [
+  { label: 'Город', chapter: 'city' },
+  { label: 'Пол', chapter: 'sex' },
+  { label: 'Возраст', chapter: 'age' },
+] as const;
 
 type ModalFiltersProps = {
   isOpen: boolean;
   onClose: () => void;
   filters: FiltersType;
-  onChangeFilters: (_: FiltersType) => void;
+  onChangeFilters: (filters: FiltersType) => void;
 };
 
 export const ModalFilters = ({
@@ -94,38 +37,51 @@ export const ModalFilters = ({
     null,
   );
 
-  const title =
-    filtersMock.find((item) => item.chapter === chapter)?.label ??
-    'Фильтры';
+  const citiesQuery = useGetCities();
+  const agesQuery = useGetAges();
 
-  const toggleOption = <Q extends keyof FiltersType>(
-    key: Q,
-    option: FiltersType[Q][number],
+  const optionsByChapter: FiltersType = {
+    city: (citiesQuery.data ?? []).map(({ id, name }) => ({
+      value: id,
+      label: name,
+    })),
+    sex: sexOptions,
+    age: (agesQuery.data ?? []).map(({ id, label }) => ({
+      value: id,
+      label,
+    })),
+  };
+
+  const title =
+    filterSections.find((section) => section.chapter === chapter)
+      ?.label ?? 'Фильтры';
+
+  const toggleOption = (
+    key: keyof FiltersType,
+    option: FilterOption,
   ) => {
     setCurFilters((current) => {
       const selected = current[key];
-      const remain = selected.filter(
-        (item) => String(item.value) !== String(option.value),
+      const remaining = selected.filter(
+        (item) => item.value !== option.value,
       );
 
       return {
         ...current,
         [key]:
-          remain.length === selected.length
+          remaining.length === selected.length
             ? [...selected, option]
-            : remain,
+            : remaining,
       };
     });
-  };
-
-  const handlePrev = () => {
-    setChapter(null);
   };
 
   const handleClose = () => {
     setChapter(null);
     onClose();
   };
+
+  const resetValue = { city: [], sex: [], age: [] };
 
   return (
     <Modal isOpen={isOpen} onClose={handleClose}>
@@ -140,7 +96,7 @@ export const ModalFilters = ({
               />
             }
             className={clsx(css.prev, chapter && css.visible)}
-            onClick={handlePrev}
+            onClick={() => setChapter(null)}
           />
 
           <Typo as="h2" design="Heading_S">
@@ -162,52 +118,49 @@ export const ModalFilters = ({
 
         <div className={css.modal__wrapper}>
           <div className={css.modal__content}>
-            {chapter ? (
-              <>
-                {optionsByChapter[chapter].map((option, index) => (
-                  <Checkbox
-                    key={String(option.value)}
-                    name={`${chapter}-${index}`}
-                    label={option.label}
-                    checked={curFilters[chapter].some(
-                      (item) =>
-                        String(item.value) === String(option.value),
-                    )}
-                    onChecked={() => toggleOption(chapter, option)}
-                  />
-                ))}
-              </>
-            ) : (
-              <>
-                {filtersMock.map((item) => (
+            {chapter === null
+              ? filterSections.map((section) => (
                   <button
-                    key={item.chapter}
-                    onClick={() => setChapter(item.chapter)}
+                    key={section.chapter}
+                    type="button"
+                    onClick={() => setChapter(section.chapter)}
                     className={css.chapter_btn}
                   >
-                    {item.label}
+                    {section.label}
                     <ArrowIcon
                       width={16}
                       height={16}
                       currentColor="var(--border-gray-focus)"
                     />
                   </button>
+                ))
+              : optionsByChapter[chapter].map((option) => (
+                  <Checkbox
+                    key={option.value}
+                    name={`${chapter}-${option.value}`}
+                    label={option.label}
+                    checked={curFilters[chapter].some(
+                      (item) => item.value === option.value,
+                    )}
+                    onChecked={() => toggleOption(chapter, option)}
+                  />
                 ))}
-              </>
-            )}
           </div>
 
           <div className={css.modal__actions}>
             <Button
+              type="button"
               mode="gray"
-              onClick={() =>
-                setCurFilters({ city: [], sex: [], age: [] })
-              }
+              onClick={() => {
+                setCurFilters(resetValue);
+                onChangeFilters(resetValue);
+              }}
             >
               Сбросить всё
             </Button>
 
             <Button
+              type="button"
               onClick={() => {
                 onChangeFilters(curFilters);
                 handleClose();

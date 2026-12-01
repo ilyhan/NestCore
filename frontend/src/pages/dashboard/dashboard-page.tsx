@@ -17,7 +17,7 @@ export const DashboardPage = () => {
       ) : isError ? (
         <Typo design="Text_M">Не удалось загрузить статистику</Typo>
       ) : isLoading ? (
-        <Typo design="Text_M">Загрузка…</Typo>
+        <Typo design="Text_M">Загрузка...</Typo>
       ) : null}
     </PageLayout>
   );

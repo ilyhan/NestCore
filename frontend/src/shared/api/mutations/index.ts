@@ -1,0 +1,1 @@
+export { useUpdateCitizen } from './citizens';

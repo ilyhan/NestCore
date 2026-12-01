@@ -3,3 +3,4 @@ export {
   useGetCities,
   useGetAges,
 } from './statistics';
+export { useGetCitizens, useGetCitizenById } from './citizens';

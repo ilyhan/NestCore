@@ -21,7 +21,11 @@ const tabsData = [
   },
 ];
 
-export const Tabs = ({ ...user }: Citizens) => {
+type TabsProps = Citizens & {
+  id: string;
+};
+
+export const Tabs = ({ id, ...user }: TabsProps) => {
   const [selectedTab, setSelectedTab] = useState(tabsData[0].label);
   const ActiveTab =
     tabsData.find((t) => t.label === selectedTab) ?? tabsData[0];
@@ -45,7 +49,7 @@ export const Tabs = ({ ...user }: Citizens) => {
       </div>
 
       <div className={css.tabs__content}>
-        <ActiveTab.Component {...user} />
+        <ActiveTab.Component id={id} {...user} />
       </div>
     </div>
   );

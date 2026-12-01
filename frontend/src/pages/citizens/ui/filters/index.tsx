@@ -1,18 +1,24 @@
 import { useState } from 'react';
 import { Button, Input } from '@/shared/ui';
 import { SearchIcon } from '@/shared/assets/icons';
-import css from './styles.module.scss';
 import type { FiltersType } from '@/shared/types';
 import { ModalFilters } from '../modal';
+import css from './styles.module.scss';
 
-export const Filters = () => {
+type FiltersProps = {
+  search: string;
+  filters: FiltersType;
+  onSearchChange: (_: string) => void;
+  onFiltersChange: (_: FiltersType) => void;
+};
+
+export const Filters = ({
+  search,
+  filters,
+  onSearchChange,
+  onFiltersChange,
+}: FiltersProps) => {
   const [isFiltersOpen, setIsFiltersOpen] = useState(false);
-  const [search, setSearch] = useState('');
-  const [filters, setFilters] = useState<FiltersType>({
-    city: [],
-    sex: [],
-    age: [],
-  });
 
   return (
     <div className={css.filters}>
@@ -20,7 +26,7 @@ export const Filters = () => {
         icon={<SearchIcon />}
         value={search}
         placeholder="Поиск по ФИО"
-        onChange={(e) => setSearch(e.target.value)}
+        onChange={(e) => onSearchChange(e.target.value)}
         className={css.filters__search}
       />
 
@@ -31,7 +37,7 @@ export const Filters = () => {
           isOpen={isFiltersOpen}
           onClose={() => setIsFiltersOpen(false)}
           filters={filters}
-          onChangeFilters={setFilters}
+          onChangeFilters={onFiltersChange}
         />
       )}
     </div>

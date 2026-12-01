@@ -8,6 +8,7 @@ type TabFormProps = {
   onChangeEdit: () => void;
   onCancel: () => void;
   onSubmit: (e: SubmitEvent<HTMLFormElement>) => void;
+  isLoading?: boolean;
 };
 
 export const TabForm = ({
@@ -16,6 +17,7 @@ export const TabForm = ({
   onChangeEdit,
   onCancel,
   onSubmit,
+  isLoading,
 }: TabFormProps) => {
   return (
     <form className={css.form} onSubmit={onSubmit}>
@@ -26,16 +28,21 @@ export const TabForm = ({
           <>
             <Button
               key="cancel"
-              className={css.form__button}
-              mode="gray"
-              onClick={onCancel}
               type="button"
+              mode="gray"
+              className={css.form__button}
+              onClick={onCancel}
+              disabled={isLoading}
             >
               Отменить
             </Button>
 
-            <Button className={css.form__button} type="submit">
-              Сохранить
+            <Button
+              className={css.form__button}
+              type="submit"
+              disabled={isLoading}
+            >
+              {isLoading ? 'Сохранение...' : 'Сохранить'}
             </Button>
           </>
         ) : (

@@ -3,7 +3,7 @@ import { z } from 'zod';
 export const generalInfoSchema = z.object({
   firstName: z.string().trim().min(1, { error: 'Миниму 1 буква' }),
   lastName: z.string().trim().min(2, { error: 'Минмум 2 буквы' }),
-  middleName: z.string().trim(),
+  middleName: z.string().optional(),
   sex: z.enum(['men', 'women']),
   city: z.string().trim().min(1, { error: 'Введите город' }),
   dateBirtday: z.iso

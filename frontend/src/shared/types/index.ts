@@ -6,6 +6,8 @@ export type {
   CitizensContacts,
   CitizensDocuments,
   Citizens,
+  CitizensFilterParam,
+  UpdateCitizenType,
 } from './citizens';
 export type { FilterOption, FiltersType } from './filter';
 export type { IconProps } from './icon';
