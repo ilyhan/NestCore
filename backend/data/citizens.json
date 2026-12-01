@@ -1,72 +1,1962 @@
 [
-  {"general":{"id":1,"firstName":"Сергей","lastName":"Иванов","middleName":"Александрович","sex":"men","dateBirtday":"1987-04-15","city":"Москва"},"documents":{"passport":{"series":"0001","number":"000001","issuedBy":"Учебное подразделение № 01, Москва","issueDate":"2007-05-22","departmentCode":"000-001"},"snils":"000-000-001 00","inn":"000000000001"},"contacts":{"phoneNumber":"+7 000 000-00-01","email":"sergey.ivanov@example.test","telegram":"@nestcore_mock_01","cite":"https://citizen-01.example.test"}},
-  {"general":{"id":2,"firstName":"Анна","lastName":"Петрова","middleName":"Сергеевна","sex":"women","dateBirtday":"1992-11-22","city":"Воронеж"},"documents":{"passport":{"series":"0002","number":"000002","issuedBy":"Учебное подразделение № 02, Воронеж","issueDate":"2012-12-14","departmentCode":"000-002"},"snils":"000-000-002 00","inn":"000000000002"},"contacts":{"phoneNumber":"+7 000 000-00-02","email":"anna.petrova@example.test","telegram":"@nestcore_mock_02","cite":"https://citizen-02.example.test"}},
-  {"general":{"id":3,"firstName":"Дмитрий","lastName":"Сидоров","middleName":"Владимирович","sex":"men","dateBirtday":"1975-06-03","city":"Санкт-Петербург"},"documents":{"passport":{"series":"0003","number":"000003","issuedBy":"Учебное подразделение № 03, Санкт-Петербург","issueDate":"2020-07-10","departmentCode":"000-003"},"snils":"000-000-003 00","inn":"000000000003"},"contacts":{"phoneNumber":"+7 000 000-00-03","email":"dmitry.sidorov@example.test","telegram":"@nestcore_mock_03","cite":"https://citizen-03.example.test"}},
-  {"general":{"id":4,"firstName":"Елена","lastName":"Смирнова","middleName":"Игоревна","sex":"women","dateBirtday":"1989-01-28","city":"Казань"},"documents":{"passport":{"series":"0004","number":"000004","issuedBy":"Учебное подразделение № 04, Казань","issueDate":"2009-02-19","departmentCode":"000-004"},"snils":"000-000-004 00","inn":"000000000004"},"contacts":{"phoneNumber":"+7 000 000-00-04","email":"elena.smirnova@example.test","telegram":"@nestcore_mock_04","cite":"https://citizen-04.example.test"}},
-  {"general":{"id":5,"firstName":"Михаил","lastName":"Кузнецов","middleName":"Павлович","sex":"men","dateBirtday":"1964-09-19","city":"Краснодар"},"documents":{"passport":{"series":"0005","number":"000005","issuedBy":"Учебное подразделение № 05, Краснодар","issueDate":"2009-10-06","departmentCode":"000-005"},"snils":"000-000-005 00","inn":"000000000005"},"contacts":{"phoneNumber":"+7 000 000-00-05","email":"mikhail.kuznetsov@example.test","telegram":"@nestcore_mock_05","cite":"https://citizen-05.example.test"}},
-  {"general":{"id":6,"firstName":"Юлия","lastName":"Волкова","middleName":"Андреевна","sex":"women","dateBirtday":"1998-03-07","city":"Екатеринбург"},"documents":{"passport":{"series":"0006","number":"000006","issuedBy":"Учебное подразделение № 06, Екатеринбург","issueDate":"2018-03-29","departmentCode":"000-006"},"snils":"000-000-006 00","inn":"000000000006"},"contacts":{"phoneNumber":"+7 000 000-00-06","email":"yulia.volkova@example.test","telegram":"@nestcore_mock_06","cite":"https://citizen-06.example.test"}},
-  {"general":{"id":7,"firstName":"Алексей","lastName":"Фёдоров","middleName":"Николаевич","sex":"men","dateBirtday":"1981-12-11","city":"Новосибирск"},"documents":{"passport":{"series":"0007","number":"000007","issuedBy":"Учебное подразделение № 07, Новосибирск","issueDate":"2002-01-16","departmentCode":"000-007"},"snils":"000-000-007 00","inn":"000000000007"},"contacts":{"phoneNumber":"+7 000 000-00-07","email":"alexey.fedorov@example.test","telegram":"@nestcore_mock_07","cite":"https://citizen-07.example.test"}},
-  {"general":{"id":8,"firstName":"Наталья","lastName":"Гаврилова","middleName":"Викторовна","sex":"women","dateBirtday":"1970-07-25","city":"Ростов-на-Дону"},"documents":{"passport":{"series":"0008","number":"000008","issuedBy":"Учебное подразделение № 08, Ростов-на-Дону","issueDate":"2015-08-13","departmentCode":"000-008"},"snils":"000-000-008 00","inn":"000000000008"},"contacts":{"phoneNumber":"+7 000 000-00-08","email":"natalya.gavrilova@example.test","telegram":"@nestcore_mock_08","cite":"https://citizen-08.example.test"}},
-  {"general":{"id":9,"firstName":"Артём","lastName":"Морозов","middleName":"Олегович","sex":"men","dateBirtday":"2004-08-12","city":"Воронеж"},"documents":{"passport":{"series":"0009","number":"000009","issuedBy":"Учебное подразделение № 09, Воронеж","issueDate":"2024-09-04","departmentCode":"000-009"},"snils":"000-000-009 00","inn":"000000000009"},"contacts":{"phoneNumber":"+7 000 000-00-09","email":"artem.morozov@example.test","telegram":"@nestcore_mock_09","cite":"https://citizen-09.example.test"}},
-  {"general":{"id":10,"firstName":"Мария","lastName":"Соколова","middleName":"Денисовна","sex":"women","dateBirtday":"2012-05-18","city":"Москва"},"documents":{"passport":{"series":"0010","number":"000010","issuedBy":"Учебное подразделение № 10, Москва","issueDate":"2026-06-02","departmentCode":"000-010"},"snils":"000-000-010 00","inn":"000000000010"},"contacts":{"phoneNumber":"+7 000 000-00-10","email":"maria.sokolova@example.test","telegram":"@nestcore_mock_10","cite":"https://citizen-10.example.test"}},
-  {"general":{"id":11,"firstName":"Александр","lastName":"Орлов","middleName":"Максимович","sex":"men","dateBirtday":"2012-07-04","city":"Москва"},"documents":{"passport":{"series":"0011","number":"000011","issuedBy":"Учебное подразделение № 11, Москва","issueDate":"2026-07-05","departmentCode":"000-011"},"snils":"000-000-011 00","inn":"000000000011"},"contacts":{"phoneNumber":"+7 000 000-00-11","email":"citizen-11@example.test","telegram":"@nestcore_mock_11","cite":"https://citizen-11.example.test"}},
-  {"general":{"id":12,"firstName":"Виктория","lastName":"Лебедева","middleName":"Романовна","sex":"women","dateBirtday":"2002-02-15","city":"Санкт-Петербург"},"documents":{"passport":{"series":"0012","number":"000012","issuedBy":"Учебное подразделение № 12, Санкт-Петербург","issueDate":"2022-02-16","departmentCode":"000-012"},"snils":"000-000-012 00","inn":"000000000012"},"contacts":{"phoneNumber":"+7 000 000-00-12","email":"citizen-12@example.test","telegram":"@nestcore_mock_12","cite":"https://citizen-12.example.test"}},
-  {"general":{"id":13,"firstName":"Павел","lastName":"Козлов","middleName":"Ильич","sex":"men","dateBirtday":"1984-09-26","city":"Воронеж"},"documents":{"passport":{"series":"0013","number":"000013","issuedBy":"Учебное подразделение № 13, Воронеж","issueDate":"2006-09-27","departmentCode":"000-013"},"snils":"000-000-013 00","inn":"000000000013"},"contacts":{"phoneNumber":"+7 000 000-00-13","email":"citizen-13@example.test","telegram":"@nestcore_mock_13","cite":"https://citizen-13.example.test"}},
-  {"general":{"id":14,"firstName":"Дарья","lastName":"Новикова","middleName":"Аркадьевна","sex":"women","dateBirtday":"1961-04-10","city":"Казань"},"documents":{"passport":{"series":"0014","number":"000014","issuedBy":"Учебное подразделение № 14, Казань","issueDate":"2007-04-11","departmentCode":"000-014"},"snils":"000-000-014 00","inn":"000000000014"},"contacts":{"phoneNumber":"+7 000 000-00-14","email":"citizen-14@example.test","telegram":"@nestcore_mock_14","cite":"https://citizen-14.example.test"}},
-  {"general":{"id":15,"firstName":"Роман","lastName":"Егоров","middleName":"Дмитриевич","sex":"men","dateBirtday":"2009-11-21","city":"Краснодар"},"documents":{"passport":{"series":"0015","number":"000015","issuedBy":"Учебное подразделение № 15, Краснодар","issueDate":"2023-11-22","departmentCode":"000-015"},"snils":"000-000-015 00","inn":"000000000015"},"contacts":{"phoneNumber":"+7 000 000-00-15","email":"citizen-15@example.test","telegram":"@nestcore_mock_15","cite":"https://citizen-15.example.test"}},
-  {"general":{"id":16,"firstName":"Полина","lastName":"Попова","middleName":"Валерьевна","sex":"women","dateBirtday":"1999-06-05","city":"Москва"},"documents":{"passport":{"series":"0016","number":"000016","issuedBy":"Учебное подразделение № 16, Москва","issueDate":"2019-06-06","departmentCode":"000-016"},"snils":"000-000-016 00","inn":"000000000016"},"contacts":{"phoneNumber":"+7 000 000-00-16","email":"citizen-16@example.test","telegram":"@nestcore_mock_16","cite":"https://citizen-16.example.test"}},
-  {"general":{"id":17,"firstName":"Никита","lastName":"Васильев","middleName":"Антонович","sex":"men","dateBirtday":"1979-01-16","city":"Екатеринбург"},"documents":{"passport":{"series":"0017","number":"000017","issuedBy":"Учебное подразделение № 17, Екатеринбург","issueDate":"2024-01-17","departmentCode":"000-017"},"snils":"000-000-017 00","inn":"000000000017"},"contacts":{"phoneNumber":"+7 000 000-00-17","email":"citizen-17@example.test","telegram":"@nestcore_mock_17","cite":"https://citizen-17.example.test"}},
-  {"general":{"id":18,"firstName":"Светлана","lastName":"Захарова","middleName":"Артёмовна","sex":"women","dateBirtday":"1935-08-27","city":"Новосибирск"},"documents":{"passport":{"series":"0018","number":"000018","issuedBy":"Учебное подразделение № 18, Новосибирск","issueDate":"2003-08-28","departmentCode":"000-018"},"snils":"000-000-018 00","inn":"000000000018"},"contacts":{"phoneNumber":"+7 000 000-00-18","email":"citizen-18@example.test","telegram":"@nestcore_mock_18","cite":"https://citizen-18.example.test"}},
-  {"general":{"id":19,"firstName":"Григорий","lastName":"Михайлов","middleName":"Борисович","sex":"men","dateBirtday":"2008-03-11","city":"Ростов-на-Дону"},"documents":{"passport":{"series":"0019","number":"000019","issuedBy":"Учебное подразделение № 19, Ростов-на-Дону","issueDate":"2022-03-12","departmentCode":"000-019"},"snils":"000-000-019 00","inn":"000000000019"},"contacts":{"phoneNumber":"+7 000 000-00-19","email":"citizen-19@example.test","telegram":"@nestcore_mock_19","cite":"https://citizen-19.example.test"}},
-  {"general":{"id":20,"firstName":"Алина","lastName":"Крылова","middleName":"Ильинична","sex":"women","dateBirtday":"1988-10-22","city":"Нижний Новгород"},"documents":{"passport":{"series":"0020","number":"000020","issuedBy":"Учебное подразделение № 20, Нижний Новгород","issueDate":"2008-10-23","departmentCode":"000-020"},"snils":"000-000-020 00","inn":"000000000020"},"contacts":{"phoneNumber":"+7 000 000-00-20","email":"citizen-20@example.test","telegram":"@nestcore_mock_20","cite":"https://citizen-20.example.test"}},
-  {"general":{"id":21,"firstName":"Илья","lastName":"Павлов","middleName":"Матвеевич","sex":"men","dateBirtday":"1967-05-06","city":"Воронеж"},"documents":{"passport":{"series":"0021","number":"000021","issuedBy":"Учебное подразделение № 21, Воронеж","issueDate":"2012-05-07","departmentCode":"000-021"},"snils":"000-000-021 00","inn":"000000000021"},"contacts":{"phoneNumber":"+7 000 000-00-21","email":"citizen-21@example.test","telegram":"@nestcore_mock_21","cite":"https://citizen-21.example.test"}},
-  {"general":{"id":22,"firstName":"Ксения","lastName":"Белова","middleName":"Константиновна","sex":"women","dateBirtday":"2010-12-17","city":"Самара"},"documents":{"passport":{"series":"0022","number":"000022","issuedBy":"Учебное подразделение № 22, Самара","issueDate":"2024-12-18","departmentCode":"000-022"},"snils":"000-000-022 00","inn":"000000000022"},"contacts":{"phoneNumber":"+7 000 000-00-22","email":"citizen-22@example.test","telegram":"@nestcore_mock_22","cite":"https://citizen-22.example.test"}},
-  {"general":{"id":23,"firstName":"Олег","lastName":"Семёнов","middleName":"Геннадьевич","sex":"men","dateBirtday":"1994-07-01","city":"Уфа"},"documents":{"passport":{"series":"0023","number":"000023","issuedBy":"Учебное подразделение № 23, Уфа","issueDate":"2014-07-02","departmentCode":"000-023"},"snils":"000-000-023 00","inn":"000000000023"},"contacts":{"phoneNumber":"+7 000 000-00-23","email":"citizen-23@example.test","telegram":"@nestcore_mock_23","cite":"https://citizen-23.example.test"}},
-  {"general":{"id":24,"firstName":"Вероника","lastName":"Голубева","middleName":"Кирилловна","sex":"women","dateBirtday":"1975-02-12","city":"Пермь"},"documents":{"passport":{"series":"0024","number":"000024","issuedBy":"Учебное подразделение № 24, Пермь","issueDate":"2020-02-13","departmentCode":"000-024"},"snils":"000-000-024 00","inn":"000000000024"},"contacts":{"phoneNumber":"+7 000 000-00-24","email":"citizen-24@example.test","telegram":"@nestcore_mock_24","cite":"https://citizen-24.example.test"}},
-  {"general":{"id":25,"firstName":"Максим","lastName":"Виноградов","middleName":"Глебович","sex":"men","dateBirtday":"1939-09-23","city":"Москва"},"documents":{"passport":{"series":"0025","number":"000025","issuedBy":"Учебное подразделение № 25, Москва","issueDate":"2002-09-24","departmentCode":"000-025"},"snils":"000-000-025 00","inn":"000000000025"},"contacts":{"phoneNumber":"+7 000 000-00-25","email":"citizen-25@example.test","telegram":"@nestcore_mock_25","cite":"https://citizen-25.example.test"}},
-  {"general":{"id":26,"firstName":"Валерия","lastName":"Богданова","middleName":"Денисовна","sex":"women","dateBirtday":"2004-04-07","city":"Санкт-Петербург"},"documents":{"passport":{"series":"0026","number":"000026","issuedBy":"Учебное подразделение № 26, Санкт-Петербург","issueDate":"2024-04-08","departmentCode":"000-026"},"snils":"000-000-026 00","inn":"000000000026"},"contacts":{"phoneNumber":"+7 000 000-00-26","email":"citizen-26@example.test","telegram":"@nestcore_mock_26","cite":"https://citizen-26.example.test"}},
-  {"general":{"id":27,"firstName":"Кирилл","lastName":"Алексеев","middleName":"Юрьевич","sex":"men","dateBirtday":"1983-11-18","city":"Краснодар"},"documents":{"passport":{"series":"0027","number":"000027","issuedBy":"Учебное подразделение № 27, Краснодар","issueDate":"2004-11-19","departmentCode":"000-027"},"snils":"000-000-027 00","inn":"000000000027"},"contacts":{"phoneNumber":"+7 000 000-00-27","email":"citizen-27@example.test","telegram":"@nestcore_mock_27","cite":"https://citizen-27.example.test"}},
-  {"general":{"id":28,"firstName":"Татьяна","lastName":"Воробьёва","middleName":"Олеговна","sex":"women","dateBirtday":"1964-06-02","city":"Новосибирск"},"documents":{"passport":{"series":"0028","number":"000028","issuedBy":"Учебное подразделение № 28, Новосибирск","issueDate":"2009-06-03","departmentCode":"000-028"},"snils":"000-000-028 00","inn":"000000000028"},"contacts":{"phoneNumber":"+7 000 000-00-28","email":"citizen-28@example.test","telegram":"@nestcore_mock_28","cite":"https://citizen-28.example.test"}},
-  {"general":{"id":29,"firstName":"Владимир","lastName":"Зайцев","middleName":"Петрович","sex":"men","dateBirtday":"2010-01-13","city":"Воронеж"},"documents":{"passport":{"series":"0029","number":"000029","issuedBy":"Учебное подразделение № 29, Воронеж","issueDate":"2024-01-14","departmentCode":"000-029"},"snils":"000-000-029 00","inn":"000000000029"},"contacts":{"phoneNumber":"+7 000 000-00-29","email":"citizen-29@example.test","telegram":"@nestcore_mock_29","cite":"https://citizen-29.example.test"}},
-  {"general":{"id":30,"firstName":"Ольга","lastName":"Соловьёва","middleName":"Львовна","sex":"women","dateBirtday":"1992-08-24","city":"Екатеринбург"},"documents":{"passport":{"series":"0030","number":"000030","issuedBy":"Учебное подразделение № 30, Екатеринбург","issueDate":"2012-08-25","departmentCode":"000-030"},"snils":"000-000-030 00","inn":"000000000030"},"contacts":{"phoneNumber":"+7 000 000-00-30","email":"citizen-30@example.test","telegram":"@nestcore_mock_30","cite":"https://citizen-30.example.test"}},
-  {"general":{"id":31,"firstName":"Евгений","lastName":"Борисов","middleName":"Андреевич","sex":"men","dateBirtday":"1972-03-08","city":"Нижний Новгород"},"documents":{"passport":{"series":"0031","number":"000031","issuedBy":"Учебное подразделение № 31, Нижний Новгород","issueDate":"2017-03-09","departmentCode":"000-031"},"snils":"000-000-031 00","inn":"000000000031"},"contacts":{"phoneNumber":"+7 000 000-00-31","email":"citizen-31@example.test","telegram":"@nestcore_mock_31","cite":"https://citizen-31.example.test"}},
-  {"general":{"id":32,"firstName":"Надежда","lastName":"Яковлева","middleName":"Фёдоровна","sex":"women","dateBirtday":"1944-10-19","city":"Москва"},"documents":{"passport":{"series":"0032","number":"000032","issuedBy":"Учебное подразделение № 32, Москва","issueDate":"2001-10-20","departmentCode":"000-032"},"snils":"000-000-032 00","inn":"000000000032"},"contacts":{"phoneNumber":"+7 000 000-00-32","email":"citizen-32@example.test","telegram":"@nestcore_mock_32","cite":"https://citizen-32.example.test"}},
-  {"general":{"id":33,"firstName":"Антон","lastName":"Кузьмин","middleName":"Леонидович","sex":"men","dateBirtday":"2003-05-03","city":"Санкт-Петербург"},"documents":{"passport":{"series":"0033","number":"000033","issuedBy":"Учебное подразделение № 33, Санкт-Петербург","issueDate":"2023-05-04","departmentCode":"000-033"},"snils":"000-000-033 00","inn":"000000000033"},"contacts":{"phoneNumber":"+7 000 000-00-33","email":"citizen-33@example.test","telegram":"@nestcore_mock_33","cite":"https://citizen-33.example.test"}},
-  {"general":{"id":34,"firstName":"Марина","lastName":"Григорьева","middleName":"Михайловна","sex":"women","dateBirtday":"1981-12-14","city":"Воронеж"},"documents":{"passport":{"series":"0034","number":"000034","issuedBy":"Учебное подразделение № 34, Воронеж","issueDate":"2003-12-15","departmentCode":"000-034"},"snils":"000-000-034 00","inn":"000000000034"},"contacts":{"phoneNumber":"+7 000 000-00-34","email":"citizen-34@example.test","telegram":"@nestcore_mock_34","cite":"https://citizen-34.example.test"}},
-  {"general":{"id":35,"firstName":"Матвей","lastName":"Романов","middleName":"Иванович","sex":"men","dateBirtday":"1962-07-25","city":"Казань"},"documents":{"passport":{"series":"0035","number":"000035","issuedBy":"Учебное подразделение № 35, Казань","issueDate":"2007-07-26","departmentCode":"000-035"},"snils":"000-000-035 00","inn":"000000000035"},"contacts":{"phoneNumber":"+7 000 000-00-35","email":"citizen-35@example.test","telegram":"@nestcore_mock_35","cite":"https://citizen-35.example.test"}},
-  {"general":{"id":36,"firstName":"Ирина","lastName":"Воронина","middleName":"Никитична","sex":"women","dateBirtday":"2012-02-09","city":"Краснодар"},"documents":{"passport":{"series":"0036","number":"000036","issuedBy":"Учебное подразделение № 36, Краснодар","issueDate":"2026-02-10","departmentCode":"000-036"},"snils":"000-000-036 00","inn":"000000000036"},"contacts":{"phoneNumber":"+7 000 000-00-36","email":"citizen-36@example.test","telegram":"@nestcore_mock_36","cite":"https://citizen-36.example.test"}},
-  {"general":{"id":37,"firstName":"Виктор","lastName":"Филиппов","middleName":"Евгеньевич","sex":"men","dateBirtday":"1995-09-20","city":"Москва"},"documents":{"passport":{"series":"0037","number":"000037","issuedBy":"Учебное подразделение № 37, Москва","issueDate":"2015-09-21","departmentCode":"000-037"},"snils":"000-000-037 00","inn":"000000000037"},"contacts":{"phoneNumber":"+7 000 000-00-37","email":"citizen-37@example.test","telegram":"@nestcore_mock_37","cite":"https://citizen-37.example.test"}},
-  {"general":{"id":38,"firstName":"Алёна","lastName":"Никитина","middleName":"Игоревна","sex":"women","dateBirtday":"1973-04-04","city":"Екатеринбург"},"documents":{"passport":{"series":"0038","number":"000038","issuedBy":"Учебное подразделение № 38, Екатеринбург","issueDate":"2018-04-05","departmentCode":"000-038"},"snils":"000-000-038 00","inn":"000000000038"},"contacts":{"phoneNumber":"+7 000 000-00-38","email":"citizen-38@example.test","telegram":"@nestcore_mock_38","cite":"https://citizen-38.example.test"}},
-  {"general":{"id":39,"firstName":"Станислав","lastName":"Макаров","middleName":"Васильевич","sex":"men","dateBirtday":"1948-11-15","city":"Новосибирск"},"documents":{"passport":{"series":"0039","number":"000039","issuedBy":"Учебное подразделение № 39, Новосибирск","issueDate":"2008-11-16","departmentCode":"000-039"},"snils":"000-000-039 00","inn":"000000000039"},"contacts":{"phoneNumber":"+7 000 000-00-39","email":"citizen-39@example.test","telegram":"@nestcore_mock_39","cite":"https://citizen-39.example.test"}},
-  {"general":{"id":40,"firstName":"Лидия","lastName":"Тихонова","middleName":"Викторовна","sex":"women","dateBirtday":"2006-06-26","city":"Ростов-на-Дону"},"documents":{"passport":{"series":"0040","number":"000040","issuedBy":"Учебное подразделение № 40, Ростов-на-Дону","issueDate":"2026-06-27","departmentCode":"000-040"},"snils":"000-000-040 00","inn":"000000000040"},"contacts":{"phoneNumber":"+7 000 000-00-40","email":"citizen-40@example.test","telegram":"@nestcore_mock_40","cite":"https://citizen-40.example.test"}},
-  {"general":{"id":41,"firstName":"Виталий","lastName":"Максимов","middleName":"Робертович","sex":"men","dateBirtday":"1985-01-10","city":"Нижний Новгород"},"documents":{"passport":{"series":"0041","number":"000041","issuedBy":"Учебное подразделение № 41, Нижний Новгород","issueDate":"2005-01-11","departmentCode":"000-041"},"snils":"000-000-041 00","inn":"000000000041"},"contacts":{"phoneNumber":"+7 000 000-00-41","email":"citizen-41@example.test","telegram":"@nestcore_mock_41","cite":"https://citizen-41.example.test"}},
-  {"general":{"id":42,"firstName":"Жанна","lastName":"Пахомова","middleName":"Алексеевна","sex":"women","dateBirtday":"1965-08-21","city":"Воронеж"},"documents":{"passport":{"series":"0042","number":"000042","issuedBy":"Учебное подразделение № 42, Воронеж","issueDate":"2010-08-22","departmentCode":"000-042"},"snils":"000-000-042 00","inn":"000000000042"},"contacts":{"phoneNumber":"+7 000 000-00-42","email":"citizen-42@example.test","telegram":"@nestcore_mock_42","cite":"https://citizen-42.example.test"}},
-  {"general":{"id":43,"firstName":"Ярослав","lastName":"Киселёв","middleName":"Степанович","sex":"men","dateBirtday":"2009-03-05","city":"Самара"},"documents":{"passport":{"series":"0043","number":"000043","issuedBy":"Учебное подразделение № 43, Самара","issueDate":"2023-03-06","departmentCode":"000-043"},"snils":"000-000-043 00","inn":"000000000043"},"contacts":{"phoneNumber":"+7 000 000-00-43","email":"citizen-43@example.test","telegram":"@nestcore_mock_43","cite":"https://citizen-43.example.test"}},
-  {"general":{"id":44,"firstName":"Вера","lastName":"Ильина","middleName":"Эдуардовна","sex":"women","dateBirtday":"1996-10-16","city":"Уфа"},"documents":{"passport":{"series":"0044","number":"000044","issuedBy":"Учебное подразделение № 44, Уфа","issueDate":"2016-10-17","departmentCode":"000-044"},"snils":"000-000-044 00","inn":"000000000044"},"contacts":{"phoneNumber":"+7 000 000-00-44","email":"citizen-44@example.test","telegram":"@nestcore_mock_44","cite":"https://citizen-44.example.test"}},
-  {"general":{"id":45,"firstName":"Вадим","lastName":"Андреев","middleName":"Георгиевич","sex":"men","dateBirtday":"1976-05-27","city":"Пермь"},"documents":{"passport":{"series":"0045","number":"000045","issuedBy":"Учебное подразделение № 45, Пермь","issueDate":"2021-05-28","departmentCode":"000-045"},"snils":"000-000-045 00","inn":"000000000045"},"contacts":{"phoneNumber":"+7 000 000-00-45","email":"citizen-45@example.test","telegram":"@nestcore_mock_45","cite":"https://citizen-45.example.test"}},
-  {"general":{"id":46,"firstName":"Любовь","lastName":"Краснова","middleName":"Валентиновна","sex":"women","dateBirtday":"1951-12-11","city":"Москва"},"documents":{"passport":{"series":"0046","number":"000046","issuedBy":"Учебное подразделение № 46, Москва","issueDate":"2007-12-12","departmentCode":"000-046"},"snils":"000-000-046 00","inn":"000000000046"},"contacts":{"phoneNumber":"+7 000 000-00-46","email":"citizen-46@example.test","telegram":"@nestcore_mock_46","cite":"https://citizen-46.example.test"}},
-  {"general":{"id":47,"firstName":"Глеб","lastName":"Фомин","middleName":"Сергеевич","sex":"men","dateBirtday":"2002-07-22","city":"Санкт-Петербург"},"documents":{"passport":{"series":"0047","number":"000047","issuedBy":"Учебное подразделение № 47, Санкт-Петербург","issueDate":"2022-07-23","departmentCode":"000-047"},"snils":"000-000-047 00","inn":"000000000047"},"contacts":{"phoneNumber":"+7 000 000-00-47","email":"citizen-47@example.test","telegram":"@nestcore_mock_47","cite":"https://citizen-47.example.test"}},
-  {"general":{"id":48,"firstName":"Лариса","lastName":"Рябова","middleName":"Анатольевна","sex":"women","dateBirtday":"1987-02-06","city":"Краснодар"},"documents":{"passport":{"series":"0048","number":"000048","issuedBy":"Учебное подразделение № 48, Краснодар","issueDate":"2007-02-07","departmentCode":"000-048"},"snils":"000-000-048 00","inn":"000000000048"},"contacts":{"phoneNumber":"+7 000 000-00-48","email":"citizen-48@example.test","telegram":"@nestcore_mock_48","cite":"https://citizen-48.example.test"}},
-  {"general":{"id":49,"firstName":"Тимур","lastName":"Данилов","middleName":"Русланович","sex":"men","dateBirtday":"1966-09-17","city":"Новосибирск"},"documents":{"passport":{"series":"0049","number":"000049","issuedBy":"Учебное подразделение № 49, Новосибирск","issueDate":"2011-09-18","departmentCode":"000-049"},"snils":"000-000-049 00","inn":"000000000049"},"contacts":{"phoneNumber":"+7 000 000-00-49","email":"citizen-49@example.test","telegram":"@nestcore_mock_49","cite":"https://citizen-49.example.test"}},
-  {"general":{"id":50,"firstName":"Софья","lastName":"Котова","middleName":"Григорьевна","sex":"women","dateBirtday":"2011-04-01","city":"Воронеж"},"documents":{"passport":{"series":"0050","number":"000050","issuedBy":"Учебное подразделение № 50, Воронеж","issueDate":"2025-04-02","departmentCode":"000-050"},"snils":"000-000-050 00","inn":"000000000050"},"contacts":{"phoneNumber":"+7 000 000-00-50","email":"citizen-50@example.test","telegram":"@nestcore_mock_50","cite":"https://citizen-50.example.test"}},
-  {"general":{"id":51,"firstName":"Леонид","lastName":"Денисов","middleName":"Валерьевич","sex":"men","dateBirtday":"1998-11-12","city":"Екатеринбург"},"documents":{"passport":{"series":"0051","number":"000051","issuedBy":"Учебное подразделение № 51, Екатеринбург","issueDate":"2018-11-13","departmentCode":"000-051"},"snils":"000-000-051 00","inn":"000000000051"},"contacts":{"phoneNumber":"+7 000 000-00-51","email":"citizen-51@example.test","telegram":"@nestcore_mock_51","cite":"https://citizen-51.example.test"}},
-  {"general":{"id":52,"firstName":"Яна","lastName":"Миронова","middleName":"Эмильевна","sex":"women","dateBirtday":"1978-06-23","city":"Нижний Новгород"},"documents":{"passport":{"series":"0052","number":"000052","issuedBy":"Учебное подразделение № 52, Нижний Новгород","issueDate":"2023-06-24","departmentCode":"000-052"},"snils":"000-000-052 00","inn":"000000000052"},"contacts":{"phoneNumber":"+7 000 000-00-52","email":"citizen-52@example.test","telegram":"@nestcore_mock_52","cite":"https://citizen-52.example.test"}},
-  {"general":{"id":53,"firstName":"Борис","lastName":"Тарасов","middleName":"Семёнович","sex":"men","dateBirtday":"1954-01-07","city":"Москва"},"documents":{"passport":{"series":"0053","number":"000053","issuedBy":"Учебное подразделение № 53, Москва","issueDate":"2006-01-08","departmentCode":"000-053"},"snils":"000-000-053 00","inn":"000000000053"},"contacts":{"phoneNumber":"+7 000 000-00-53","email":"citizen-53@example.test","telegram":"@nestcore_mock_53","cite":"https://citizen-53.example.test"}},
-  {"general":{"id":54,"firstName":"Екатерина","lastName":"Осипова","middleName":"Артёмовна","sex":"women","dateBirtday":"2005-08-18","city":"Санкт-Петербург"},"documents":{"passport":{"series":"0054","number":"000054","issuedBy":"Учебное подразделение № 54, Санкт-Петербург","issueDate":"2025-08-19","departmentCode":"000-054"},"snils":"000-000-054 00","inn":"000000000054"},"contacts":{"phoneNumber":"+7 000 000-00-54","email":"citizen-54@example.test","telegram":"@nestcore_mock_54","cite":"https://citizen-54.example.test"}},
-  {"general":{"id":55,"firstName":"Георгий","lastName":"Калинин","middleName":"Олегович","sex":"men","dateBirtday":"1990-03-02","city":"Воронеж"},"documents":{"passport":{"series":"0055","number":"000055","issuedBy":"Учебное подразделение № 55, Воронеж","issueDate":"2010-03-03","departmentCode":"000-055"},"snils":"000-000-055 00","inn":"000000000055"},"contacts":{"phoneNumber":"+7 000 000-00-55","email":"citizen-55@example.test","telegram":"@nestcore_mock_55","cite":"https://citizen-55.example.test"}},
-  {"general":{"id":56,"firstName":"Анастасия","lastName":"Устинова","middleName":"Львовна","sex":"women","dateBirtday":"1968-10-13","city":"Казань"},"documents":{"passport":{"series":"0056","number":"000056","issuedBy":"Учебное подразделение № 56, Казань","issueDate":"2013-10-14","departmentCode":"000-056"},"snils":"000-000-056 00","inn":"000000000056"},"contacts":{"phoneNumber":"+7 000 000-00-56","email":"citizen-56@example.test","telegram":"@nestcore_mock_56","cite":"https://citizen-56.example.test"}},
-  {"general":{"id":57,"firstName":"Степан","lastName":"Медведев","middleName":"Михайлович","sex":"men","dateBirtday":"2010-05-24","city":"Краснодар"},"documents":{"passport":{"series":"0057","number":"000057","issuedBy":"Учебное подразделение № 57, Краснодар","issueDate":"2024-05-25","departmentCode":"000-057"},"snils":"000-000-057 00","inn":"000000000057"},"contacts":{"phoneNumber":"+7 000 000-00-57","email":"citizen-57@example.test","telegram":"@nestcore_mock_57","cite":"https://citizen-57.example.test"}},
-  {"general":{"id":58,"firstName":"Валентина","lastName":"Носова","middleName":"Павловна","sex":"women","dateBirtday":"1999-12-08","city":"Москва"},"documents":{"passport":{"series":"0058","number":"000058","issuedBy":"Учебное подразделение № 58, Москва","issueDate":"2019-12-09","departmentCode":"000-058"},"snils":"000-000-058 00","inn":"000000000058"},"contacts":{"phoneNumber":"+7 000 000-00-58","email":"citizen-58@example.test","telegram":"@nestcore_mock_58","cite":"https://citizen-58.example.test"}},
-  {"general":{"id":59,"firstName":"Валерий","lastName":"Сафонов","middleName":"Тимофеевич","sex":"men","dateBirtday":"1980-07-19","city":"Екатеринбург"},"documents":{"passport":{"series":"0059","number":"000059","issuedBy":"Учебное подразделение № 59, Екатеринбург","issueDate":"2025-07-20","departmentCode":"000-059"},"snils":"000-000-059 00","inn":"000000000059"},"contacts":{"phoneNumber":"+7 000 000-00-59","email":"citizen-59@example.test","telegram":"@nestcore_mock_59","cite":"https://citizen-59.example.test"}},
-  {"general":{"id":60,"firstName":"Галина","lastName":"Ершова","middleName":"Ивановна","sex":"women","dateBirtday":"1957-02-03","city":"Новосибирск"},"documents":{"passport":{"series":"0060","number":"000060","issuedBy":"Учебное подразделение № 60, Новосибирск","issueDate":"2005-02-04","departmentCode":"000-060"},"snils":"000-000-060 00","inn":"000000000060"},"contacts":{"phoneNumber":"+7 000 000-00-60","email":"citizen-60@example.test","telegram":"@nestcore_mock_60","cite":"https://citizen-60.example.test"}},
-  {"general":{"id":61,"firstName":"Юрий","lastName":"Баранов","middleName":"Дмитриевич","sex":"men","dateBirtday":"2007-09-14","city":"Ростов-на-Дону"},"documents":{"passport":{"series":"0061","number":"000061","issuedBy":"Учебное подразделение № 61, Ростов-на-Дону","issueDate":"2021-09-15","departmentCode":"000-061"},"snils":"000-000-061 00","inn":"000000000061"},"contacts":{"phoneNumber":"+7 000 000-00-61","email":"citizen-61@example.test","telegram":"@nestcore_mock_61","cite":"https://citizen-61.example.test"}},
-  {"general":{"id":62,"firstName":"Инна","lastName":"Казакова","middleName":"Петровна","sex":"women","dateBirtday":"1991-04-25","city":"Нижний Новгород"},"documents":{"passport":{"series":"0062","number":"000062","issuedBy":"Учебное подразделение № 62, Нижний Новгород","issueDate":"2011-04-26","departmentCode":"000-062"},"snils":"000-000-062 00","inn":"000000000062"},"contacts":{"phoneNumber":"+7 000 000-00-62","email":"citizen-62@example.test","telegram":"@nestcore_mock_62","cite":"https://citizen-62.example.test"}},
-  {"general":{"id":63,"firstName":"Пётр","lastName":"Комаров","middleName":"Андреевич","sex":"men","dateBirtday":"1970-11-09","city":"Воронеж"},"documents":{"passport":{"series":"0063","number":"000063","issuedBy":"Учебное подразделение № 63, Воронеж","issueDate":"2015-11-10","departmentCode":"000-063"},"snils":"000-000-063 00","inn":"000000000063"},"contacts":{"phoneNumber":"+7 000 000-00-63","email":"citizen-63@example.test","telegram":"@nestcore_mock_63","cite":"https://citizen-63.example.test"}},
-  {"general":{"id":64,"firstName":"Милана","lastName":"Суханова","middleName":"Леонидовна","sex":"women","dateBirtday":"2009-06-20","city":"Самара"},"documents":{"passport":{"series":"0064","number":"000064","issuedBy":"Учебное подразделение № 64, Самара","issueDate":"2023-06-21","departmentCode":"000-064"},"snils":"000-000-064 00","inn":"000000000064"},"contacts":{"phoneNumber":"+7 000 000-00-64","email":"citizen-64@example.test","telegram":"@nestcore_mock_64","cite":"https://citizen-64.example.test"}},
-  {"general":{"id":65,"firstName":"Андрей","lastName":"Сорокин","middleName":"Николаевич","sex":"men","dateBirtday":"2001-01-04","city":"Уфа"},"documents":{"passport":{"series":"0065","number":"000065","issuedBy":"Учебное подразделение № 65, Уфа","issueDate":"2021-01-05","departmentCode":"000-065"},"snils":"000-000-065 00","inn":"000000000065"},"contacts":{"phoneNumber":"+7 000 000-00-65","email":"citizen-65@example.test","telegram":"@nestcore_mock_65","cite":"https://citizen-65.example.test"}},
-  {"general":{"id":66,"firstName":"Диана","lastName":"Ефимова","middleName":"Романовна","sex":"women","dateBirtday":"1981-08-15","city":"Пермь"},"documents":{"passport":{"series":"0066","number":"000066","issuedBy":"Учебное подразделение № 66, Пермь","issueDate":"2026-08-16","departmentCode":"000-066"},"snils":"000-000-066 00","inn":"000000000066"},"contacts":{"phoneNumber":"+7 000 000-00-66","email":"citizen-66@example.test","telegram":"@nestcore_mock_66","cite":"https://citizen-66.example.test"}},
-  {"general":{"id":67,"firstName":"Анатолий","lastName":"Цветков","middleName":"Глебович","sex":"men","dateBirtday":"1959-03-26","city":"Москва"},"documents":{"passport":{"series":"0067","number":"000067","issuedBy":"Учебное подразделение № 67, Москва","issueDate":"2004-03-27","departmentCode":"000-067"},"snils":"000-000-067 00","inn":"000000000067"},"contacts":{"phoneNumber":"+7 000 000-00-67","email":"citizen-67@example.test","telegram":"@nestcore_mock_67","cite":"https://citizen-67.example.test"}},
-  {"general":{"id":68,"firstName":"Елизавета","lastName":"Жукова","middleName":"Аркадьевна","sex":"women","dateBirtday":"2008-10-10","city":"Санкт-Петербург"},"documents":{"passport":{"series":"0068","number":"000068","issuedBy":"Учебное подразделение № 68, Санкт-Петербург","issueDate":"2022-10-11","departmentCode":"000-068"},"snils":"000-000-068 00","inn":"000000000068"},"contacts":{"phoneNumber":"+7 000 000-00-68","email":"citizen-68@example.test","telegram":"@nestcore_mock_68","cite":"https://citizen-68.example.test"}},
-  {"general":{"id":69,"firstName":"Фёдор","lastName":"Савельев","middleName":"Игоревич","sex":"men","dateBirtday":"1997-05-21","city":"Краснодар"},"documents":{"passport":{"series":"0069","number":"000069","issuedBy":"Учебное подразделение № 69, Краснодар","issueDate":"2017-05-22","departmentCode":"000-069"},"snils":"000-000-069 00","inn":"000000000069"},"contacts":{"phoneNumber":"+7 000 000-00-69","email":"citizen-69@example.test","telegram":"@nestcore_mock_69","cite":"https://citizen-69.example.test"}},
-  {"general":{"id":70,"firstName":"Людмила","lastName":"Самойлова","middleName":"Александровна","sex":"women","dateBirtday":"1970-12-05","city":"Новосибирск"},"documents":{"passport":{"series":"0070","number":"000070","issuedBy":"Учебное подразделение № 70, Новосибирск","issueDate":"2015-12-06","departmentCode":"000-070"},"snils":"000-000-070 00","inn":"000000000070"},"contacts":{"phoneNumber":"+7 000 000-00-70","email":"citizen-70@example.test","telegram":"@nestcore_mock_70","cite":"https://citizen-70.example.test"}}
+  {
+    "general": {
+      "id": 1,
+      "firstName": "Сергей",
+      "lastName": "Иванов",
+      "middleName": "Александрович",
+      "sex": "men",
+      "dateBirtday": "1987-04-15",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0001",
+        "number": "000001",
+        "issuedBy": "Учебное подразделение № 01, Москва",
+        "issueDate": "2007-05-22",
+        "departmentCode": "000-001"
+      },
+      "snils": "000-000-001 00",
+      "inn": "000000000001"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-01",
+      "email": "sergey.ivanov@example.test",
+      "telegram": "@nestcore_mock_01",
+      "cite": "https://citizen-01.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 2,
+      "firstName": "Анна",
+      "lastName": "Петрова",
+      "middleName": "Сергеевна",
+      "sex": "women",
+      "dateBirtday": "1992-11-22",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0002",
+        "number": "000002",
+        "issuedBy": "Учебное подразделение № 02, Воронеж",
+        "issueDate": "2012-12-14",
+        "departmentCode": "000-002"
+      },
+      "snils": "",
+      "inn": "000000000002"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-02",
+      "email": "anna.petrova@example.test",
+      "telegram": "@nestcore_mock_02",
+      "cite": "https://citizen-02.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 3,
+      "firstName": "Дмитрий",
+      "lastName": "Сидоров",
+      "middleName": "Владимирович",
+      "sex": "men",
+      "dateBirtday": "1975-06-03",
+      "city": "Уфа"
+    },
+    "documents": {
+      "passport": {
+        "series": "0003",
+        "number": "",
+        "issuedBy": "Учебное подразделение № 03, Санкт-Петербург",
+        "issueDate": "2020-07-10",
+        "departmentCode": "000-003"
+      },
+      "snils": "000-000-003 00",
+      "inn": "000000000003"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-1717",
+      "email": "",
+      "telegram": "@nestcore_mock_012",
+      "cite": "https://citizen-03.example.tdc"
+    }
+  },
+  {
+    "general": {
+      "id": 4,
+      "firstName": "Елена",
+      "lastName": "Смирнова",
+      "middleName": "Игоревна",
+      "sex": "women",
+      "dateBirtday": "1989-01-28",
+      "city": "Казань"
+    },
+    "documents": {
+      "passport": {
+        "series": "",
+        "number": "",
+        "issuedBy": "",
+        "issueDate": "2009-02-19",
+        "departmentCode": ""
+      },
+      "snils": "000-000-004 00",
+      "inn": "000000000004"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-04",
+      "email": "elena.smirnova@example.test",
+      "telegram": "@nestcore_mock_04",
+      "cite": "https://citizen-04.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 5,
+      "firstName": "Михаил",
+      "lastName": "Кузнецов",
+      "middleName": "Павлович",
+      "sex": "men",
+      "dateBirtday": "1964-09-19",
+      "city": "Краснодар"
+    },
+    "documents": {
+      "passport": {
+        "series": "0005",
+        "number": "000005",
+        "issuedBy": "",
+        "issueDate": "2009-10-06",
+        "departmentCode": ""
+      },
+      "snils": "000-000-005 00",
+      "inn": "000000000005"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-05",
+      "email": "mikhail.kuznetsov@example.test",
+      "telegram": "@nestcore_mock_05",
+      "cite": "https://citizen-05.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 6,
+      "firstName": "Юлия",
+      "lastName": "Волкова",
+      "middleName": "Андреевна",
+      "sex": "women",
+      "dateBirtday": "1998-03-07",
+      "city": "Екатеринбург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0006",
+        "number": "000006",
+        "issuedBy": "Учебное подразделение № 06, Екатеринбург",
+        "issueDate": "2018-03-29",
+        "departmentCode": "000-006"
+      },
+      "snils": "000-000-006 00",
+      "inn": "000000000006"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-06",
+      "email": "yulia.volkova@example.test",
+      "telegram": "@nestcore_mock_06",
+      "cite": "https://citizen-06.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 7,
+      "firstName": "Алексей",
+      "lastName": "Фёдоров",
+      "middleName": "Николаевич",
+      "sex": "men",
+      "dateBirtday": "1981-12-11",
+      "city": "Новосибирск"
+    },
+    "documents": {
+      "passport": {
+        "series": "0007",
+        "number": "000007",
+        "issuedBy": "Учебное подразделение № 07, Новосибирск",
+        "issueDate": "2002-01-16",
+        "departmentCode": "000-007"
+      },
+      "snils": "000-000-007 00",
+      "inn": "000000000007"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-07",
+      "email": "alexey.fedorov@example.test",
+      "telegram": "@nestcore_mock_07",
+      "cite": "https://citizen-07.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 8,
+      "firstName": "Наталья",
+      "lastName": "Гаврилова",
+      "middleName": "Викторовна",
+      "sex": "women",
+      "dateBirtday": "1970-07-25",
+      "city": "Ростов-на-Дону"
+    },
+    "documents": {
+      "passport": {
+        "series": "0008",
+        "number": "000008",
+        "issuedBy": "Учебное подразделение № 08, Ростов-на-Дону",
+        "issueDate": "2015-08-13",
+        "departmentCode": "000-008"
+      },
+      "snils": "000-000-008 00",
+      "inn": "000000000008"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-08",
+      "email": "natalya.gavrilova@example.test",
+      "telegram": "@nestcore_mock_08",
+      "cite": "https://citizen-08.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 9,
+      "firstName": "Артём",
+      "lastName": "Морозов",
+      "middleName": "Олегович",
+      "sex": "men",
+      "dateBirtday": "2004-08-12",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0009",
+        "number": "000009",
+        "issuedBy": "Учебное подразделение № 09, Воронеж",
+        "issueDate": "2024-09-04",
+        "departmentCode": "000-009"
+      },
+      "snils": "000-000-009 00",
+      "inn": "000000000009"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-09",
+      "email": "artem.morozov@example.test",
+      "telegram": "@nestcore_mock_09",
+      "cite": "https://citizen-09.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 10,
+      "firstName": "Мария",
+      "lastName": "Соколова",
+      "middleName": "Денисовна",
+      "sex": "women",
+      "dateBirtday": "2012-05-18",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0010",
+        "number": "000010",
+        "issuedBy": "Учебное подразделение № 10, Москва",
+        "issueDate": "2026-06-02",
+        "departmentCode": "000-010"
+      },
+      "snils": "000-000-010 00",
+      "inn": "000000000010"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-10",
+      "email": "maria.sokolova@example.test",
+      "telegram": "@nestcore_mock_10",
+      "cite": "https://citizen-10.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 11,
+      "firstName": "Александр",
+      "lastName": "Орлов",
+      "middleName": "Максимович",
+      "sex": "men",
+      "dateBirtday": "2012-07-04",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0011",
+        "number": "000011",
+        "issuedBy": "Учебное подразделение № 11, Москва",
+        "issueDate": "2026-07-05",
+        "departmentCode": "000-011"
+      },
+      "snils": "000-000-011 00",
+      "inn": "000000000011"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-11",
+      "email": "citizen-11@example.test",
+      "telegram": "@nestcore_mock_11",
+      "cite": "https://citizen-11.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 12,
+      "firstName": "Виктория",
+      "lastName": "Лебедева",
+      "middleName": "Романовна",
+      "sex": "women",
+      "dateBirtday": "2002-02-15",
+      "city": "Санкт-Петербург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0012",
+        "number": "000012",
+        "issuedBy": "Учебное подразделение № 12, Санкт-Петербург",
+        "issueDate": "2022-02-16",
+        "departmentCode": "000-012"
+      },
+      "snils": "000-000-012 00",
+      "inn": "000000000012"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-12",
+      "email": "citizen-12@example.test",
+      "telegram": "@nestcore_mock_12",
+      "cite": "https://citizen-12.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 13,
+      "firstName": "Павел",
+      "lastName": "Козлов",
+      "middleName": "Ильич",
+      "sex": "men",
+      "dateBirtday": "1984-09-26",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0013",
+        "number": "000013",
+        "issuedBy": "Учебное подразделение № 13, Воронеж",
+        "issueDate": "2006-09-27",
+        "departmentCode": "000-013"
+      },
+      "snils": "000-000-013 00",
+      "inn": "000000000013"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-13",
+      "email": "citizen-13@example.test",
+      "telegram": "@nestcore_mock_13",
+      "cite": "https://citizen-13.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 14,
+      "firstName": "Дарья",
+      "lastName": "Новикова",
+      "middleName": "Аркадьевна",
+      "sex": "women",
+      "dateBirtday": "1961-04-10",
+      "city": "Казань"
+    },
+    "documents": {
+      "passport": {
+        "series": "0014",
+        "number": "000014",
+        "issuedBy": "Учебное подразделение № 14, Казань",
+        "issueDate": "2007-04-11",
+        "departmentCode": "000-014"
+      },
+      "snils": "000-000-014 00",
+      "inn": "000000000014"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-14",
+      "email": "citizen-14@example.test",
+      "telegram": "@nestcore_mock_14",
+      "cite": "https://citizen-14.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 15,
+      "firstName": "Роман",
+      "lastName": "Егоров",
+      "middleName": "Дмитриевич",
+      "sex": "men",
+      "dateBirtday": "2009-11-21",
+      "city": "Краснодар"
+    },
+    "documents": {
+      "passport": {
+        "series": "0015",
+        "number": "000015",
+        "issuedBy": "Учебное подразделение № 15, Краснодар",
+        "issueDate": "2023-11-22",
+        "departmentCode": "000-015"
+      },
+      "snils": "000-000-015 00",
+      "inn": "000000000015"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-15",
+      "email": "citizen-15@example.test",
+      "telegram": "@nestcore_mock_15",
+      "cite": "https://citizen-15.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 16,
+      "firstName": "Полина",
+      "lastName": "Попова",
+      "middleName": "Валерьевна",
+      "sex": "women",
+      "dateBirtday": "1999-06-05",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0016",
+        "number": "000016",
+        "issuedBy": "Учебное подразделение № 16, Москва",
+        "issueDate": "2019-06-06",
+        "departmentCode": "000-016"
+      },
+      "snils": "000-000-016 00",
+      "inn": "000000000016"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-16",
+      "email": "citizen-16@example.test",
+      "telegram": "@nestcore_mock_16",
+      "cite": "https://citizen-16.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 17,
+      "firstName": "Никита",
+      "lastName": "Васильев",
+      "middleName": "Антонович",
+      "sex": "men",
+      "dateBirtday": "1979-01-16",
+      "city": "Екатеринбург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0017",
+        "number": "000017",
+        "issuedBy": "Учебное подразделение № 17, Екатеринбург",
+        "issueDate": "2024-01-17",
+        "departmentCode": "000-017"
+      },
+      "snils": "000-000-017 00",
+      "inn": "000000000017"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-17",
+      "email": "citizen-17@example.test",
+      "telegram": "@nestcore_mock_17",
+      "cite": "https://citizen-17.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 18,
+      "firstName": "Светлана",
+      "lastName": "Захарова",
+      "middleName": "Артёмовна",
+      "sex": "women",
+      "dateBirtday": "1935-08-27",
+      "city": "Новосибирск"
+    },
+    "documents": {
+      "passport": {
+        "series": "0018",
+        "number": "000018",
+        "issuedBy": "Учебное подразделение № 18, Новосибирск",
+        "issueDate": "2003-08-28",
+        "departmentCode": "000-018"
+      },
+      "snils": "000-000-018 00",
+      "inn": "000000000018"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-18",
+      "email": "citizen-18@example.test",
+      "telegram": "@nestcore_mock_18",
+      "cite": "https://citizen-18.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 19,
+      "firstName": "Григорий",
+      "lastName": "Михайлов",
+      "middleName": "Борисович",
+      "sex": "men",
+      "dateBirtday": "2008-03-11",
+      "city": "Ростов-на-Дону"
+    },
+    "documents": {
+      "passport": {
+        "series": "0019",
+        "number": "000019",
+        "issuedBy": "Учебное подразделение № 19, Ростов-на-Дону",
+        "issueDate": "2022-03-12",
+        "departmentCode": "000-019"
+      },
+      "snils": "000-000-019 00",
+      "inn": "000000000019"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-19",
+      "email": "citizen-19@example.test",
+      "telegram": "@nestcore_mock_19",
+      "cite": "https://citizen-19.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 20,
+      "firstName": "Алина",
+      "lastName": "Крылова",
+      "middleName": "Ильинична",
+      "sex": "women",
+      "dateBirtday": "1988-10-22",
+      "city": "Нижний Новгород"
+    },
+    "documents": {
+      "passport": {
+        "series": "0020",
+        "number": "000020",
+        "issuedBy": "Учебное подразделение № 20, Нижний Новгород",
+        "issueDate": "2008-10-23",
+        "departmentCode": "000-020"
+      },
+      "snils": "000-000-020 00",
+      "inn": "000000000020"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-20",
+      "email": "citizen-20@example.test",
+      "telegram": "@nestcore_mock_20",
+      "cite": "https://citizen-20.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 21,
+      "firstName": "Илья",
+      "lastName": "Павлов",
+      "middleName": "Матвеевич",
+      "sex": "men",
+      "dateBirtday": "1967-05-06",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0021",
+        "number": "000021",
+        "issuedBy": "Учебное подразделение № 21, Воронеж",
+        "issueDate": "2012-05-07",
+        "departmentCode": "000-021"
+      },
+      "snils": "000-000-021 00",
+      "inn": "000000000021"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-21",
+      "email": "citizen-21@example.test",
+      "telegram": "@nestcore_mock_21",
+      "cite": "https://citizen-21.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 22,
+      "firstName": "Ксения",
+      "lastName": "Белова",
+      "middleName": "Константиновна",
+      "sex": "women",
+      "dateBirtday": "2010-12-17",
+      "city": "Самара"
+    },
+    "documents": {
+      "passport": {
+        "series": "0022",
+        "number": "000022",
+        "issuedBy": "Учебное подразделение № 22, Самара",
+        "issueDate": "2024-12-18",
+        "departmentCode": "000-022"
+      },
+      "snils": "000-000-022 00",
+      "inn": "000000000022"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-22",
+      "email": "citizen-22@example.test",
+      "telegram": "@nestcore_mock_22",
+      "cite": "https://citizen-22.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 23,
+      "firstName": "Олег",
+      "lastName": "Семёнов",
+      "middleName": "Геннадьевич",
+      "sex": "men",
+      "dateBirtday": "1994-07-01",
+      "city": "Уфа"
+    },
+    "documents": {
+      "passport": {
+        "series": "0023",
+        "number": "000023",
+        "issuedBy": "Учебное подразделение № 23, Уфа",
+        "issueDate": "2014-07-02",
+        "departmentCode": "000-023"
+      },
+      "snils": "000-000-023 00",
+      "inn": "000000000023"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-23",
+      "email": "citizen-23@example.test",
+      "telegram": "@nestcore_mock_23",
+      "cite": "https://citizen-23.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 24,
+      "firstName": "Вероника",
+      "lastName": "Голубева",
+      "middleName": "Кирилловна",
+      "sex": "women",
+      "dateBirtday": "1975-02-12",
+      "city": "Пермь"
+    },
+    "documents": {
+      "passport": {
+        "series": "0024",
+        "number": "000024",
+        "issuedBy": "Учебное подразделение № 24, Пермь",
+        "issueDate": "2020-02-13",
+        "departmentCode": "000-024"
+      },
+      "snils": "000-000-024 00",
+      "inn": "000000000024"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-24",
+      "email": "citizen-24@example.test",
+      "telegram": "@nestcore_mock_24",
+      "cite": "https://citizen-24.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 25,
+      "firstName": "Максим",
+      "lastName": "Виноградов",
+      "middleName": "Глебович",
+      "sex": "men",
+      "dateBirtday": "1939-09-23",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0025",
+        "number": "000025",
+        "issuedBy": "Учебное подразделение № 25, Москва",
+        "issueDate": "2002-09-24",
+        "departmentCode": "000-025"
+      },
+      "snils": "000-000-025 00",
+      "inn": "000000000025"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-25",
+      "email": "citizen-25@example.test",
+      "telegram": "@nestcore_mock_25",
+      "cite": "https://citizen-25.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 26,
+      "firstName": "Валерия",
+      "lastName": "Богданова",
+      "middleName": "Денисовна",
+      "sex": "women",
+      "dateBirtday": "2004-04-07",
+      "city": "Санкт-Петербург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0026",
+        "number": "000026",
+        "issuedBy": "Учебное подразделение № 26, Санкт-Петербург",
+        "issueDate": "2024-04-08",
+        "departmentCode": "000-026"
+      },
+      "snils": "000-000-026 00",
+      "inn": "000000000026"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-26",
+      "email": "citizen-26@example.test",
+      "telegram": "@nestcore_mock_26",
+      "cite": "https://citizen-26.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 27,
+      "firstName": "Кирилл",
+      "lastName": "Алексеев",
+      "middleName": "Юрьевич",
+      "sex": "men",
+      "dateBirtday": "1983-11-18",
+      "city": "Краснодар"
+    },
+    "documents": {
+      "passport": {
+        "series": "0027",
+        "number": "000027",
+        "issuedBy": "Учебное подразделение № 27, Краснодар",
+        "issueDate": "2004-11-19",
+        "departmentCode": "000-027"
+      },
+      "snils": "000-000-027 00",
+      "inn": "000000000027"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-27",
+      "email": "citizen-27@example.test",
+      "telegram": "@nestcore_mock_27",
+      "cite": "https://citizen-27.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 28,
+      "firstName": "Татьяна",
+      "lastName": "Воробьёва",
+      "middleName": "Олеговна",
+      "sex": "women",
+      "dateBirtday": "1964-06-02",
+      "city": "Новосибирск"
+    },
+    "documents": {
+      "passport": {
+        "series": "0028",
+        "number": "000028",
+        "issuedBy": "Учебное подразделение № 28, Новосибирск",
+        "issueDate": "2009-06-03",
+        "departmentCode": "000-028"
+      },
+      "snils": "000-000-028 00",
+      "inn": "000000000028"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-28",
+      "email": "citizen-28@example.test",
+      "telegram": "@nestcore_mock_28",
+      "cite": "https://citizen-28.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 29,
+      "firstName": "Владимир",
+      "lastName": "Зайцев",
+      "middleName": "Петрович",
+      "sex": "men",
+      "dateBirtday": "2010-01-13",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0029",
+        "number": "000029",
+        "issuedBy": "Учебное подразделение № 29, Воронеж",
+        "issueDate": "2024-01-14",
+        "departmentCode": "000-029"
+      },
+      "snils": "000-000-029 00",
+      "inn": "000000000029"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-29",
+      "email": "citizen-29@example.test",
+      "telegram": "@nestcore_mock_29",
+      "cite": "https://citizen-29.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 30,
+      "firstName": "Ольга",
+      "lastName": "Соловьёва",
+      "middleName": "Львовна",
+      "sex": "women",
+      "dateBirtday": "1992-08-24",
+      "city": "Екатеринбург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0030",
+        "number": "000030",
+        "issuedBy": "Учебное подразделение № 30, Екатеринбург",
+        "issueDate": "2012-08-25",
+        "departmentCode": "000-030"
+      },
+      "snils": "000-000-030 00",
+      "inn": "000000000030"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-30",
+      "email": "citizen-30@example.test",
+      "telegram": "@nestcore_mock_30",
+      "cite": "https://citizen-30.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 31,
+      "firstName": "Евгений",
+      "lastName": "Борисов",
+      "middleName": "Андреевич",
+      "sex": "men",
+      "dateBirtday": "1972-03-08",
+      "city": "Нижний Новгород"
+    },
+    "documents": {
+      "passport": {
+        "series": "0031",
+        "number": "000031",
+        "issuedBy": "Учебное подразделение № 31, Нижний Новгород",
+        "issueDate": "2017-03-09",
+        "departmentCode": "000-031"
+      },
+      "snils": "000-000-031 00",
+      "inn": "000000000031"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-31",
+      "email": "citizen-31@example.test",
+      "telegram": "@nestcore_mock_31",
+      "cite": "https://citizen-31.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 32,
+      "firstName": "Надежда",
+      "lastName": "Яковлева",
+      "middleName": "Фёдоровна",
+      "sex": "women",
+      "dateBirtday": "1944-10-19",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0032",
+        "number": "000032",
+        "issuedBy": "Учебное подразделение № 32, Москва",
+        "issueDate": "2001-10-20",
+        "departmentCode": "000-032"
+      },
+      "snils": "000-000-032 00",
+      "inn": "000000000032"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-32",
+      "email": "citizen-32@example.test",
+      "telegram": "@nestcore_mock_32",
+      "cite": "https://citizen-32.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 33,
+      "firstName": "Антон",
+      "lastName": "Кузьмин",
+      "middleName": "Леонидович",
+      "sex": "men",
+      "dateBirtday": "2003-05-03",
+      "city": "Санкт-Петербург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0033",
+        "number": "000033",
+        "issuedBy": "Учебное подразделение № 33, Санкт-Петербург",
+        "issueDate": "2023-05-04",
+        "departmentCode": "000-033"
+      },
+      "snils": "000-000-033 00",
+      "inn": "000000000033"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-33",
+      "email": "citizen-33@example.test",
+      "telegram": "@nestcore_mock_33",
+      "cite": "https://citizen-33.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 34,
+      "firstName": "Марина",
+      "lastName": "Григорьева",
+      "middleName": "Михайловна",
+      "sex": "women",
+      "dateBirtday": "1981-12-14",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0034",
+        "number": "000034",
+        "issuedBy": "Учебное подразделение № 34, Воронеж",
+        "issueDate": "2003-12-15",
+        "departmentCode": "000-034"
+      },
+      "snils": "000-000-034 00",
+      "inn": "000000000034"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-34",
+      "email": "citizen-34@example.test",
+      "telegram": "@nestcore_mock_34",
+      "cite": "https://citizen-34.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 35,
+      "firstName": "Матвей",
+      "lastName": "Романов",
+      "middleName": "Иванович",
+      "sex": "men",
+      "dateBirtday": "1962-07-25",
+      "city": "Казань"
+    },
+    "documents": {
+      "passport": {
+        "series": "0035",
+        "number": "000035",
+        "issuedBy": "Учебное подразделение № 35, Казань",
+        "issueDate": "2007-07-26",
+        "departmentCode": "000-035"
+      },
+      "snils": "000-000-035 00",
+      "inn": "000000000035"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-35",
+      "email": "citizen-35@example.test",
+      "telegram": "@nestcore_mock_35",
+      "cite": "https://citizen-35.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 36,
+      "firstName": "Ирина",
+      "lastName": "Воронина",
+      "middleName": "Никитична",
+      "sex": "women",
+      "dateBirtday": "2012-02-09",
+      "city": "Краснодар"
+    },
+    "documents": {
+      "passport": {
+        "series": "0036",
+        "number": "000036",
+        "issuedBy": "Учебное подразделение № 36, Краснодар",
+        "issueDate": "2026-02-10",
+        "departmentCode": "000-036"
+      },
+      "snils": "000-000-036 00",
+      "inn": "000000000036"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-36",
+      "email": "citizen-36@example.test",
+      "telegram": "@nestcore_mock",
+      "cite": "https://citizen-36.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 37,
+      "firstName": "Виктор",
+      "lastName": "Филиппов",
+      "middleName": "Евгеньевич",
+      "sex": "men",
+      "dateBirtday": "1995-09-20",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0037",
+        "number": "000037",
+        "issuedBy": "Учебное подразделение № 37, Москва",
+        "issueDate": "2015-09-21",
+        "departmentCode": "000-037"
+      },
+      "snils": "000-000-037 00",
+      "inn": "000000000037"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-37",
+      "email": "citizen-37@example.test",
+      "telegram": "@nestcore_mock_37",
+      "cite": "https://citizen-37.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 38,
+      "firstName": "Алёна",
+      "lastName": "Никитина",
+      "middleName": "Игоревна",
+      "sex": "women",
+      "dateBirtday": "1973-04-04",
+      "city": "Екатеринбург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0038",
+        "number": "000038",
+        "issuedBy": "Учебное подразделение № 38, Екатеринбург",
+        "issueDate": "2018-04-05",
+        "departmentCode": "000-038"
+      },
+      "snils": "000-000-038 00",
+      "inn": "000000000038"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-38",
+      "email": "citizen-38@example.test",
+      "telegram": "@nestcore_mock_38",
+      "cite": "https://citizen-38.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 39,
+      "firstName": "Станислав",
+      "lastName": "Макаров",
+      "middleName": "Васильевич",
+      "sex": "men",
+      "dateBirtday": "1948-11-15",
+      "city": "Новосибирск"
+    },
+    "documents": {
+      "passport": {
+        "series": "0039",
+        "number": "000039",
+        "issuedBy": "Учебное подразделение № 39, Новосибирск",
+        "issueDate": "2008-11-16",
+        "departmentCode": "000-039"
+      },
+      "snils": "000-000-039 00",
+      "inn": "000000000039"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-39",
+      "email": "citizen-39@example.test",
+      "telegram": "@nestcore_mock_39",
+      "cite": "https://citizen-39.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 40,
+      "firstName": "Лидия",
+      "lastName": "Тихонова",
+      "middleName": "Викторовна",
+      "sex": "women",
+      "dateBirtday": "2006-06-26",
+      "city": "Ростов-на-Дону"
+    },
+    "documents": {
+      "passport": {
+        "series": "0040",
+        "number": "000040",
+        "issuedBy": "Учебное подразделение № 40, Ростов-на-Дону",
+        "issueDate": "2026-06-27",
+        "departmentCode": "000-040"
+      },
+      "snils": "000-000-040 00",
+      "inn": "000000000040"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-40",
+      "email": "citizen-40@example.test",
+      "telegram": "@nestcore_mock_40",
+      "cite": "https://citizen-40.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 41,
+      "firstName": "Виталий",
+      "lastName": "Максимов",
+      "middleName": "Робертович",
+      "sex": "men",
+      "dateBirtday": "1985-01-10",
+      "city": "Нижний Новгород"
+    },
+    "documents": {
+      "passport": {
+        "series": "0041",
+        "number": "000041",
+        "issuedBy": "Учебное подразделение № 41, Нижний Новгород",
+        "issueDate": "2005-01-11",
+        "departmentCode": "000-041"
+      },
+      "snils": "000-000-041 00",
+      "inn": "000000000041"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-41",
+      "email": "citizen-41@example.test",
+      "telegram": "@nestcore_mock_41",
+      "cite": "https://citizen-41.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 42,
+      "firstName": "Жанна",
+      "lastName": "Пахомова",
+      "middleName": "Алексеевна",
+      "sex": "women",
+      "dateBirtday": "1965-08-21",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0042",
+        "number": "000042",
+        "issuedBy": "Учебное подразделение № 42, Воронеж",
+        "issueDate": "2010-08-22",
+        "departmentCode": "000-042"
+      },
+      "snils": "000-000-042 00",
+      "inn": "000000000042"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-42",
+      "email": "citizen-42@example.test",
+      "telegram": "@nestcore_mock_42",
+      "cite": "https://citizen-42.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 43,
+      "firstName": "Ярослав",
+      "lastName": "Киселёв",
+      "middleName": "Степанович",
+      "sex": "men",
+      "dateBirtday": "2009-03-05",
+      "city": "Самара"
+    },
+    "documents": {
+      "passport": {
+        "series": "0043",
+        "number": "000043",
+        "issuedBy": "Учебное подразделение № 43, Самара",
+        "issueDate": "2023-03-06",
+        "departmentCode": "000-043"
+      },
+      "snils": "000-000-043 00",
+      "inn": "000000000043"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-43",
+      "email": "citizen-43@example.test",
+      "telegram": "@nestcore_mock_43",
+      "cite": "https://citizen-43.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 44,
+      "firstName": "Вера",
+      "lastName": "Ильина",
+      "middleName": "Эдуардовна",
+      "sex": "women",
+      "dateBirtday": "1996-10-16",
+      "city": "Уфа"
+    },
+    "documents": {
+      "passport": {
+        "series": "0044",
+        "number": "000044",
+        "issuedBy": "Учебное подразделение № 44, Уфа",
+        "issueDate": "2016-10-17",
+        "departmentCode": "000-044"
+      },
+      "snils": "000-000-044 00",
+      "inn": "000000000044"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-44",
+      "email": "citizen-44@example.test",
+      "telegram": "@nestcore_mock_44",
+      "cite": "https://citizen-44.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 45,
+      "firstName": "Вадим",
+      "lastName": "Андреев",
+      "middleName": "Георгиевич",
+      "sex": "men",
+      "dateBirtday": "1976-05-27",
+      "city": "Пермь"
+    },
+    "documents": {
+      "passport": {
+        "series": "0045",
+        "number": "000045",
+        "issuedBy": "Учебное подразделение № 45, Пермь",
+        "issueDate": "2021-05-28",
+        "departmentCode": "000-045"
+      },
+      "snils": "000-000-045 00",
+      "inn": "000000000045"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-45",
+      "email": "citizen-45@example.test",
+      "telegram": "@nestcore_mock_45",
+      "cite": "https://citizen-45.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 46,
+      "firstName": "Любовь",
+      "lastName": "Краснова",
+      "middleName": "Валентиновна",
+      "sex": "women",
+      "dateBirtday": "1951-12-11",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0046",
+        "number": "000046",
+        "issuedBy": "Учебное подразделение № 46, Москва",
+        "issueDate": "2007-12-12",
+        "departmentCode": "000-046"
+      },
+      "snils": "000-000-046 00",
+      "inn": "000000000046"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-46",
+      "email": "citizen-46@example.test",
+      "telegram": "@nestcore_mock_46",
+      "cite": "https://citizen-46.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 47,
+      "firstName": "Глеб",
+      "lastName": "Фомин",
+      "middleName": "Сергеевич",
+      "sex": "men",
+      "dateBirtday": "2002-07-22",
+      "city": "Санкт-Петербург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0047",
+        "number": "000047",
+        "issuedBy": "Учебное подразделение № 47, Санкт-Петербург",
+        "issueDate": "2022-07-23",
+        "departmentCode": "000-047"
+      },
+      "snils": "000-000-047 00",
+      "inn": "000000000047"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-47",
+      "email": "citizen-47@example.test",
+      "telegram": "@nestcore_mock_47",
+      "cite": "https://citizen-47.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 48,
+      "firstName": "Лариса",
+      "lastName": "Рябова",
+      "middleName": "Анатольевна",
+      "sex": "women",
+      "dateBirtday": "1987-02-06",
+      "city": "Краснодар"
+    },
+    "documents": {
+      "passport": {
+        "series": "0048",
+        "number": "000048",
+        "issuedBy": "Учебное подразделение № 48, Краснодар",
+        "issueDate": "2007-02-07",
+        "departmentCode": "000-048"
+      },
+      "snils": "000-000-048 00",
+      "inn": "000000000048"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-48",
+      "email": "citizen-48@example.test",
+      "telegram": "@nestcore_mock_48",
+      "cite": "https://citizen-48.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 49,
+      "firstName": "Тимур",
+      "lastName": "Данилов",
+      "middleName": "Русланович",
+      "sex": "men",
+      "dateBirtday": "1966-09-17",
+      "city": "Новосибирск"
+    },
+    "documents": {
+      "passport": {
+        "series": "0049",
+        "number": "000049",
+        "issuedBy": "Учебное подразделение № 49, Новосибирск",
+        "issueDate": "2011-09-18",
+        "departmentCode": "000-049"
+      },
+      "snils": "000-000-049 00",
+      "inn": "000000000049"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-49",
+      "email": "citizen-49@example.test",
+      "telegram": "@nestcore_mock_49",
+      "cite": "https://citizen-49.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 50,
+      "firstName": "Софья",
+      "lastName": "Котова",
+      "middleName": "Григорьевна",
+      "sex": "women",
+      "dateBirtday": "2011-04-01",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0050",
+        "number": "000050",
+        "issuedBy": "Учебное подразделение № 50, Воронеж",
+        "issueDate": "2025-04-02",
+        "departmentCode": "000-050"
+      },
+      "snils": "000-000-050 00",
+      "inn": "000000000050"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-50",
+      "email": "citizen-50@example.test",
+      "telegram": "@nestcore_mock_50",
+      "cite": "https://citizen-50.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 51,
+      "firstName": "Леонид",
+      "lastName": "Денисов",
+      "middleName": "Валерьевич",
+      "sex": "men",
+      "dateBirtday": "1998-11-12",
+      "city": "Екатеринбург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0051",
+        "number": "000051",
+        "issuedBy": "Учебное подразделение № 51, Екатеринбург",
+        "issueDate": "2018-11-13",
+        "departmentCode": "000-051"
+      },
+      "snils": "000-000-051 00",
+      "inn": "000000000051"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-51",
+      "email": "citizen-51@example.test",
+      "telegram": "@nestcore_mock_51",
+      "cite": "https://citizen-51.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 52,
+      "firstName": "Яна",
+      "lastName": "Миронова",
+      "middleName": "Эмильевна",
+      "sex": "women",
+      "dateBirtday": "1978-06-23",
+      "city": "Нижний Новгород"
+    },
+    "documents": {
+      "passport": {
+        "series": "0052",
+        "number": "000052",
+        "issuedBy": "Учебное подразделение № 52, Нижний Новгород",
+        "issueDate": "2023-06-24",
+        "departmentCode": "000-052"
+      },
+      "snils": "000-000-052 00",
+      "inn": "000000000052"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-52",
+      "email": "citizen-52@example.test",
+      "telegram": "@nestcore_mock_52",
+      "cite": "https://citizen-52.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 53,
+      "firstName": "Борис",
+      "lastName": "Тарасов",
+      "middleName": "Семёнович",
+      "sex": "men",
+      "dateBirtday": "1954-01-07",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0053",
+        "number": "000053",
+        "issuedBy": "Учебное подразделение № 53, Москва",
+        "issueDate": "2006-01-08",
+        "departmentCode": "000-053"
+      },
+      "snils": "000-000-053 00",
+      "inn": "000000000053"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-53",
+      "email": "citizen-53@example.test",
+      "telegram": "@nestcore_mock_53",
+      "cite": "https://citizen-53.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 54,
+      "firstName": "Екатерина",
+      "lastName": "Осипова",
+      "middleName": "Артёмовна",
+      "sex": "women",
+      "dateBirtday": "2005-08-18",
+      "city": "Санкт-Петербург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0054",
+        "number": "000054",
+        "issuedBy": "Учебное подразделение № 54, Санкт-Петербург",
+        "issueDate": "2025-08-19",
+        "departmentCode": "000-054"
+      },
+      "snils": "000-000-054 00",
+      "inn": "000000000054"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-54",
+      "email": "citizen-54@example.test",
+      "telegram": "@nestcore_mock_54",
+      "cite": "https://citizen-54.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 55,
+      "firstName": "Георгий",
+      "lastName": "Калинин",
+      "middleName": "Олегович",
+      "sex": "men",
+      "dateBirtday": "1990-03-02",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0055",
+        "number": "000055",
+        "issuedBy": "Учебное подразделение № 55, Воронеж",
+        "issueDate": "2010-03-03",
+        "departmentCode": "000-055"
+      },
+      "snils": "000-000-055 00",
+      "inn": "000000000055"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-55",
+      "email": "citizen-55@example.test",
+      "telegram": "@nestcore_mock_55",
+      "cite": "https://citizen-55.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 56,
+      "firstName": "Анастасия",
+      "lastName": "Устинова",
+      "middleName": "Львовна",
+      "sex": "women",
+      "dateBirtday": "1968-10-13",
+      "city": "Казань"
+    },
+    "documents": {
+      "passport": {
+        "series": "0056",
+        "number": "000056",
+        "issuedBy": "Учебное подразделение № 56, Казань",
+        "issueDate": "2013-10-14",
+        "departmentCode": "000-056"
+      },
+      "snils": "000-000-056 00",
+      "inn": "000000000056"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-56",
+      "email": "citizen-56@example.test",
+      "telegram": "@nestcore_mock_56",
+      "cite": "https://citizen-56.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 57,
+      "firstName": "Степан",
+      "lastName": "Медведев",
+      "middleName": "Михайлович",
+      "sex": "men",
+      "dateBirtday": "2010-05-24",
+      "city": "Краснодар"
+    },
+    "documents": {
+      "passport": {
+        "series": "0057",
+        "number": "000057",
+        "issuedBy": "Учебное подразделение № 57, Краснодар",
+        "issueDate": "2024-05-25",
+        "departmentCode": "000-057"
+      },
+      "snils": "000-000-057 00",
+      "inn": "000000000057"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-57",
+      "email": "citizen-57@example.test",
+      "telegram": "@nestcore_mock_57",
+      "cite": "https://citizen-57.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 58,
+      "firstName": "Валентина",
+      "lastName": "Носова",
+      "middleName": "Павловна",
+      "sex": "women",
+      "dateBirtday": "1999-12-08",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0058",
+        "number": "000058",
+        "issuedBy": "Учебное подразделение № 58, Москва",
+        "issueDate": "2019-12-09",
+        "departmentCode": "000-058"
+      },
+      "snils": "000-000-058 00",
+      "inn": "000000000058"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-58",
+      "email": "citizen-58@example.test",
+      "telegram": "@nestcore_mock_58",
+      "cite": "https://citizen-58.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 59,
+      "firstName": "Валерий",
+      "lastName": "Сафонов",
+      "middleName": "Тимофеевич",
+      "sex": "men",
+      "dateBirtday": "1980-07-19",
+      "city": "Екатеринбург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0059",
+        "number": "000059",
+        "issuedBy": "Учебное подразделение № 59, Екатеринбург",
+        "issueDate": "2025-07-20",
+        "departmentCode": "000-059"
+      },
+      "snils": "000-000-059 00",
+      "inn": "000000000059"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-59",
+      "email": "citizen-59@example.test",
+      "telegram": "@nestcore_mock_59",
+      "cite": "https://citizen-59.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 60,
+      "firstName": "Галина",
+      "lastName": "Ершова",
+      "middleName": "Ивановна",
+      "sex": "women",
+      "dateBirtday": "1957-02-03",
+      "city": "Новосибирск"
+    },
+    "documents": {
+      "passport": {
+        "series": "0060",
+        "number": "000060",
+        "issuedBy": "Учебное подразделение № 60, Новосибирск",
+        "issueDate": "2005-02-04",
+        "departmentCode": "000-060"
+      },
+      "snils": "000-000-060 00",
+      "inn": "000000000060"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-60",
+      "email": "citizen-60@example.test",
+      "telegram": "@nestcore_mock_60",
+      "cite": "https://citizen-60.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 61,
+      "firstName": "Юрий",
+      "lastName": "Баранов",
+      "middleName": "Дмитриевич",
+      "sex": "men",
+      "dateBirtday": "2007-09-14",
+      "city": "Ростов-на-Дону"
+    },
+    "documents": {
+      "passport": {
+        "series": "0061",
+        "number": "000061",
+        "issuedBy": "Учебное подразделение № 61, Ростов-на-Дону",
+        "issueDate": "2021-09-15",
+        "departmentCode": "000-061"
+      },
+      "snils": "000-000-061 00",
+      "inn": "000000000061"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-61",
+      "email": "citizen-61@example.test",
+      "telegram": "@nestcore_mock_61",
+      "cite": "https://citizen-61.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 62,
+      "firstName": "Инна",
+      "lastName": "Казакова",
+      "middleName": "Петровна",
+      "sex": "women",
+      "dateBirtday": "1991-04-25",
+      "city": "Нижний Новгород"
+    },
+    "documents": {
+      "passport": {
+        "series": "0062",
+        "number": "000062",
+        "issuedBy": "Учебное подразделение № 62, Нижний Новгород",
+        "issueDate": "2011-04-26",
+        "departmentCode": "000-062"
+      },
+      "snils": "000-000-062 00",
+      "inn": "000000000062"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-62",
+      "email": "citizen-62@example.test",
+      "telegram": "@nestcore_mock_62",
+      "cite": "https://citizen-62.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 63,
+      "firstName": "Пётр",
+      "lastName": "Комаров",
+      "middleName": "Андреевич",
+      "sex": "men",
+      "dateBirtday": "1970-11-09",
+      "city": "Воронеж"
+    },
+    "documents": {
+      "passport": {
+        "series": "0063",
+        "number": "000063",
+        "issuedBy": "Учебное подразделение № 63, Воронеж",
+        "issueDate": "2015-11-10",
+        "departmentCode": "000-063"
+      },
+      "snils": "000-000-063 00",
+      "inn": "000000000063"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-63",
+      "email": "citizen-63@example.test",
+      "telegram": "@nestcore_mock_63",
+      "cite": "https://citizen-63.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 64,
+      "firstName": "Милана",
+      "lastName": "Суханова",
+      "middleName": "Леонидовна",
+      "sex": "women",
+      "dateBirtday": "2009-06-20",
+      "city": "Самара"
+    },
+    "documents": {
+      "passport": {
+        "series": "0064",
+        "number": "000064",
+        "issuedBy": "Учебное подразделение № 64, Самара",
+        "issueDate": "2023-06-21",
+        "departmentCode": "000-064"
+      },
+      "snils": "000-000-064 00",
+      "inn": "000000000064"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-64",
+      "email": "citizen-64@example.test",
+      "telegram": "@nestcore_mock_64",
+      "cite": "https://citizen-64.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 65,
+      "firstName": "Андрей",
+      "lastName": "Сорокин",
+      "middleName": "Николаевич",
+      "sex": "men",
+      "dateBirtday": "2001-01-04",
+      "city": "Уфа"
+    },
+    "documents": {
+      "passport": {
+        "series": "0065",
+        "number": "000065",
+        "issuedBy": "Учебное подразделение № 65, Уфа",
+        "issueDate": "2021-01-05",
+        "departmentCode": "000-065"
+      },
+      "snils": "000-000-065 00",
+      "inn": "000000000065"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-65",
+      "email": "citizen-65@example.test",
+      "telegram": "@nestcore_mock_65",
+      "cite": "https://citizen-65.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 66,
+      "firstName": "Диана",
+      "lastName": "Ефимова",
+      "middleName": "Романовна",
+      "sex": "women",
+      "dateBirtday": "1981-08-15",
+      "city": "Пермь"
+    },
+    "documents": {
+      "passport": {
+        "series": "0066",
+        "number": "000066",
+        "issuedBy": "Учебное подразделение № 66, Пермь",
+        "issueDate": "2026-08-16",
+        "departmentCode": "000-066"
+      },
+      "snils": "000-000-066 00",
+      "inn": "000000000066"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-66",
+      "email": "citizen-66@example.test",
+      "telegram": "@nestcore_mock_66",
+      "cite": "https://citizen-66.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 67,
+      "firstName": "Анатолий",
+      "lastName": "Цветков",
+      "middleName": "Глебович",
+      "sex": "men",
+      "dateBirtday": "1959-03-26",
+      "city": "Москва"
+    },
+    "documents": {
+      "passport": {
+        "series": "0067",
+        "number": "000067",
+        "issuedBy": "Учебное подразделение № 67, Москва",
+        "issueDate": "2004-03-27",
+        "departmentCode": "000-067"
+      },
+      "snils": "000-000-067 00",
+      "inn": "000000000067"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-67",
+      "email": "citizen-67@example.test",
+      "telegram": "@nestcore_mock_67",
+      "cite": "https://citizen-67.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 68,
+      "firstName": "Елизавета",
+      "lastName": "Жукова",
+      "middleName": "Аркадьевна",
+      "sex": "women",
+      "dateBirtday": "2008-10-10",
+      "city": "Санкт-Петербург"
+    },
+    "documents": {
+      "passport": {
+        "series": "0068",
+        "number": "000068",
+        "issuedBy": "Учебное подразделение № 68, Санкт-Петербург",
+        "issueDate": "2022-10-11",
+        "departmentCode": "000-068"
+      },
+      "snils": "000-000-068 00",
+      "inn": "000000000068"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-68",
+      "email": "citizen-68@example.test",
+      "telegram": "@nestcore_mock_68",
+      "cite": "https://citizen-68.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 69,
+      "firstName": "Фёдор",
+      "lastName": "Савельев",
+      "middleName": "Игоревич",
+      "sex": "men",
+      "dateBirtday": "1997-05-21",
+      "city": "Краснодар"
+    },
+    "documents": {
+      "passport": {
+        "series": "0069",
+        "number": "000069",
+        "issuedBy": "Учебное подразделение № 69, Краснодар",
+        "issueDate": "2017-05-22",
+        "departmentCode": "000-069"
+      },
+      "snils": "000-000-069 00",
+      "inn": "000000000069"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-69",
+      "email": "citizen-69@example.test",
+      "telegram": "@nestcore_mock_69",
+      "cite": "https://citizen-69.example.test"
+    }
+  },
+  {
+    "general": {
+      "id": 70,
+      "firstName": "Людмила",
+      "lastName": "Самойлова",
+      "middleName": "Александровна",
+      "sex": "women",
+      "dateBirtday": "1970-12-05",
+      "city": "Новосибирск"
+    },
+    "documents": {
+      "passport": {
+        "series": "0070",
+        "number": "000070",
+        "issuedBy": "Учебное подразделение № 70, Новосибирск",
+        "issueDate": "2015-12-06",
+        "departmentCode": "000-070"
+      },
+      "snils": "000-000-070 00",
+      "inn": "000000000070"
+    },
+    "contacts": {
+      "phoneNumber": "+7 000 000-00-70",
+      "email": "citizen-70@example.test",
+      "telegram": "@nestcore_mock_70",
+      "cite": "https://citizen-70.example.test"
+    }
+  }
 ]

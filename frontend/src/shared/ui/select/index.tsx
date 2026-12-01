@@ -3,17 +3,13 @@ import type { FieldError } from 'react-hook-form';
 import clsx from 'clsx';
 import { Typo } from '../typo';
 import css from './styles.module.scss';
-
-type Option = {
-  title: string;
-  value: number | string;
-};
+import type { FilterOption } from '@/shared/types';
 
 type SelectProps = ComponentPropsWithRef<'select'> & {
   label?: string;
   error?: FieldError;
   isRequired?: boolean;
-  options?: Option[];
+  options?: FilterOption[];
   withEmptyPlacholder?: boolean;
 };
 
@@ -47,7 +43,7 @@ export const Select = ({
 
           {options?.map((item) => (
             <option key={item.value} value={item.value}>
-              {item.title}
+              {item.label}
             </option>
           ))}
         </select>

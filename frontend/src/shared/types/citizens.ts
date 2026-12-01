@@ -14,21 +14,21 @@ export type CitizensMain = {
   lastName: string;
   middleName?: string;
   sex: SexType;
-  dateBirtday: Date;
+  dateBirtday: string;
   city: string;
 };
 
 export type CitizensDocuments = {
-  passport: PassportType;
-  snils: string;
-  inn: string;
+  passport?: Partial<PassportType>;
+  snils?: string;
+  inn?: string;
 };
 
 export type CitizensContacts = {
   phoneNumber: string;
-  email: string;
-  telegram: string;
-  cite: string;
+  email?: string;
+  telegram?: string;
+  cite?: string;
 };
 
 export type Citizens = {
@@ -36,3 +36,27 @@ export type Citizens = {
   documents: CitizensDocuments;
   contacts: CitizensContacts;
 };
+
+export type CitizensFilterParam = {
+  page: number;
+  pageSize: number;
+  search?: string;
+  filters?: {
+    city?: string[];
+    sex?: string[];
+    age?: string[];
+  };
+};
+
+export type CitizensResponse = {
+  items: CitizensMain[];
+  page: number;
+  pageSize: number;
+  total: number;
+  totalPages: number;
+};
+
+export type UpdateCitizenType =
+  | { general: Omit<Citizens['general'], 'id'> }
+  | { contacts: Citizens['contacts'] }
+  | { documents: Citizens['documents'] };

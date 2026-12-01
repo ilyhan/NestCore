@@ -17,7 +17,8 @@ export const contactSchema = z.object({
         z.literal(''),
         z.email({ error: 'Введите корректный e-mail' }),
       ]),
-    ),
+    )
+    .optional(),
   telegram: z
     .string()
     .trim()
@@ -26,7 +27,8 @@ export const contactSchema = z.object({
     })
     .regex(/^(?:@?[^@]{5,32})?$/, {
       error: 'Имя должно содержать от 5 до 32',
-    }),
+    })
+    .optional(),
   cite: z
     .string()
     .trim()
@@ -35,7 +37,8 @@ export const contactSchema = z.object({
         z.literal(''),
         z.httpUrl({ error: 'Введите адрес с http:// или https://' }),
       ]),
-    ),
+    )
+    .optional(),
 });
 
 export type ContactsFormValues = z.infer<typeof contactSchema>;

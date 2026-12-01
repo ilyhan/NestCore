@@ -4,7 +4,9 @@ import { Input, Select } from '@/shared/ui';
 import { TabForm } from '../tab-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { generalInfoSchema, type GeneralInfoFormValues } from './lib';
-import { useForm } from 'react-hook-form';
+import { Controller, useForm } from 'react-hook-form';
+import { useGetCities, useUpdateCitizen } from '@/shared/api';
+import { sexOptions } from '@/shared/lib/constans';
 
 const nameFields = [
   { name: 'firstName', label: 'Имя', required: true },
@@ -12,30 +14,45 @@ const nameFields = [
   { name: 'middleName', label: 'Отчество', required: false },
 ] as const;
 
-const sexOptions = [
-  { value: 'men', title: 'Мужской' },
-  { value: 'women', title: 'Женский' },
-];
+type GeneralInfoProps = Citizens & {
+  id: string;
+};
 
-export const GeneralInfo = ({ general }: Citizens) => {
+export const GeneralInfo = ({ id, general }: GeneralInfoProps) => {
   const [isEdit, setIsEdit] = useState(false);
+  const { mutate, isPending } = useUpdateCitizen(id);
+
+  const { data: cities } = useGetCities();
+
+  const currentCity = [{ value: general.city, label: general.city }];
+  const cityOptions = cities
+    ? cities.map(({ name }) => ({
+        value: name,
+        label: name,
+      }))
+    : currentCity;
 
   const {
+    control,
     register,
     handleSubmit,
     reset,
     formState: { errors },
   } = useForm<GeneralInfoFormValues>({
     resolver: zodResolver(generalInfoSchema),
-    defaultValues: {
-      ...general,
-      dateBirtday: general.dateBirtday.toISOString().slice(0, 10),
-    },
+    defaultValues: general,
   });
 
-  const handleSubmitForm = () => {
-    console.log('general');
-    setIsEdit(false);
+  const handleSubmitForm = (values: GeneralInfoFormValues) => {
+    mutate(
+      { general: values },
+      {
+        onSuccess: ({ general: savedGeneral }) => {
+          reset(savedGeneral);
+          setIsEdit(false);
+        },
+      },
+    );
   };
 
   const handleReset = () => {
@@ -50,6 +67,7 @@ export const GeneralInfo = ({ general }: Citizens) => {
   return (
     <TabForm
       isEdit={isEdit}
+      isLoading={isPending}
       onChangeEdit={handleEdit}
       onCancel={handleReset}
       onSubmit={handleSubmit(handleSubmitForm)}
@@ -77,14 +95,20 @@ export const GeneralInfo = ({ general }: Citizens) => {
         required
       />
 
-      <Input
-        {...register('city')}
-        id="city"
-        label="Город"
-        disabled={!isEdit}
-        error={errors.city?.message}
-        required
-        validate
+      <Controller
+        name="city"
+        control={control}
+        render={({ field, fieldState }) => (
+          <Select
+            {...field}
+            id="city"
+            label="Город"
+            options={cityOptions}
+            disabled={!isEdit}
+            error={fieldState.error}
+            required
+          />
+        )}
       />
 
       <Input

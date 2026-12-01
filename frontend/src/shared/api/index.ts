@@ -1,2 +1,9 @@
 export { queryClient } from './query-client';
-export { useGetStatistics } from './queries';
+export { useUpdateCitizen } from './mutations';
+export {
+  useGetStatistics,
+  useGetAges,
+  useGetCities,
+  useGetCitizens,
+  useGetCitizenById,
+} from './queries';

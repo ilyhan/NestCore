@@ -6,5 +6,5 @@ export type FilterOption<T = string> = {
 export type FiltersType = {
   city: FilterOption[];
   sex: FilterOption[];
-  age: FilterOption<number[]>[];
+  age: FilterOption[];
 };

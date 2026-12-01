@@ -6,6 +6,7 @@ import css from './styles.module.scss';
 import { useForm } from 'react-hook-form';
 import { documentSchema, type DocumentsFormValues } from './lib';
 import { zodResolver } from '@hookform/resolvers/zod';
+import { useUpdateCitizen } from '@/shared/api';
 
 const passportFields = [
   { name: 'series', label: 'Серия', type: 'text' },
@@ -19,8 +20,13 @@ const passportFields = [
   },
 ] as const;
 
-export const Documents = ({ documents }: Citizens) => {
+type DocumentsProps = Citizens & {
+  id: string;
+};
+
+export const Documents = ({ id, documents }: DocumentsProps) => {
   const [isEdit, setIsEdit] = useState(false);
+  const { mutate, isPending } = useUpdateCitizen(id);
 
   const {
     register,
@@ -32,9 +38,16 @@ export const Documents = ({ documents }: Citizens) => {
     resolver: zodResolver(documentSchema),
   });
 
-  const handleSubmitForm = () => {
-    console.log('submit');
-    setIsEdit(false);
+  const handleSubmitForm = (values: DocumentsFormValues) => {
+    mutate(
+      { documents: values },
+      {
+        onSuccess: ({ documents: savedDocuments }) => {
+          reset(savedDocuments);
+          setIsEdit(false);
+        },
+      },
+    );
   };
 
   const handleReset = () => {
@@ -48,6 +61,7 @@ export const Documents = ({ documents }: Citizens) => {
   return (
     <TabForm
       isEdit={isEdit}
+      isLoading={isPending}
       onChangeEdit={handleEdit}
       onCancel={handleReset}
       onSubmit={handleSubmit(handleSubmitForm)}
